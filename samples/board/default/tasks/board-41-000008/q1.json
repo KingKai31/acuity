@@ -1,0 +1,56 @@
+{
+  "aliases": [],
+  "answer": "1",
+  "answer_type": "number",
+  "family": "board",
+  "family_version": "1.0",
+  "gates": {
+    "decoded_answer": "1",
+    "margin": 0.03864459198007175,
+    "passed": true
+  },
+  "image": "image.png",
+  "image_sha256": "77451ffb0818e3cf0021a9278c594694df5927f058d7192add3caf688e51e9b0",
+  "knobs": {
+    "blur_sigma": 0.0,
+    "contrast": 1.0,
+    "size_px": 32.0,
+    "tilt_deg": 0.0
+  },
+  "question": "From which platform does the service to SILVER NOOK depart? Answer with the number only.",
+  "scene_id": "board-41-000008",
+  "schema_version": "1.0",
+  "seed": 226430310,
+  "skill": "lookup_platform",
+  "task_id": "board-41-000008-q1",
+  "uses": [
+    "r3/dest",
+    "r3/plat"
+  ],
+  "values": {
+    "r0/dest": "HOLLOW PIKE",
+    "r0/plat": "8",
+    "r0/status": "ON TIME",
+    "r0/time": "18:05",
+    "r1/dest": "HOLLOW PIKE",
+    "r1/plat": "3",
+    "r1/status": "DELAYED",
+    "r1/time": "18:46",
+    "r2/dest": "GLIMMERHOLT",
+    "r2/plat": "3",
+    "r2/status": "CANCELLED",
+    "r2/time": "19:26",
+    "r3/dest": "SILVER NOOK",
+    "r3/plat": "1",
+    "r3/status": "CANCELLED",
+    "r3/time": "19:31",
+    "r4/dest": "FROST BARROW",
+    "r4/plat": "6",
+    "r4/status": "CANCELLED",
+    "r4/time": "20:01",
+    "r5/dest": "MISTY QUORN",
+    "r5/plat": "2",
+    "r5/status": "CANCELLED",
+    "r5/time": "20:35"
+  }
+}

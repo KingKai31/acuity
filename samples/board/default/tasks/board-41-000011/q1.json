@@ -1,0 +1,56 @@
+{
+  "aliases": [],
+  "answer": "3",
+  "answer_type": "number",
+  "family": "board",
+  "family_version": "1.0",
+  "gates": {
+    "decoded_answer": "3",
+    "margin": 0.03864211407651208,
+    "passed": true
+  },
+  "image": "image.png",
+  "image_sha256": "3a224b2dbe0a088f6b04e3482d6653096756570f02b483c5424464b3282e0244",
+  "knobs": {
+    "blur_sigma": 0.0,
+    "contrast": 1.0,
+    "size_px": 32.0,
+    "tilt_deg": 0.0
+  },
+  "question": "From which platform does the service to PEWTER COVE depart? Answer with the number only.",
+  "scene_id": "board-41-000011",
+  "schema_version": "1.0",
+  "seed": 458591483,
+  "skill": "lookup_platform",
+  "task_id": "board-41-000011-q1",
+  "uses": [
+    "r3/dest",
+    "r3/plat"
+  ],
+  "values": {
+    "r0/dest": "HOLLOW PIKE",
+    "r0/plat": "12",
+    "r0/status": "CANCELLED",
+    "r0/time": "18:00",
+    "r1/dest": "BRINDLEMOOR",
+    "r1/plat": "10",
+    "r1/status": "ON TIME",
+    "r1/time": "18:21",
+    "r2/dest": "ORRINDALE",
+    "r2/plat": "1",
+    "r2/status": "ON TIME",
+    "r2/time": "18:42",
+    "r3/dest": "PEWTER COVE",
+    "r3/plat": "3",
+    "r3/status": "ON TIME",
+    "r3/time": "19:14",
+    "r4/dest": "BRINDLEMOOR",
+    "r4/plat": "1",
+    "r4/status": "ON TIME",
+    "r4/time": "19:48",
+    "r5/dest": "UMBERLYNN",
+    "r5/plat": "5",
+    "r5/status": "DELAYED",
+    "r5/time": "20:11"
+  }
+}

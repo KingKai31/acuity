@@ -1,0 +1,14 @@
+{
+  "acuity_version": "0.1.0",
+  "family": "board",
+  "knobs": {
+    "blur_sigma": 0.0,
+    "contrast": 1.0,
+    "size_px": 32.0,
+    "tilt_deg": 0.0
+  },
+  "knobs_mode": "fixed",
+  "n_scenes": 30,
+  "root_seed": 41,
+  "schema_version": "1.0"
+}

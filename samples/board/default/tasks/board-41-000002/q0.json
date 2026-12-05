@@ -1,0 +1,56 @@
+{
+  "aliases": [],
+  "answer": "22:18",
+  "answer_type": "time",
+  "family": "board",
+  "family_version": "1.0",
+  "gates": {
+    "decoded_answer": "22:18",
+    "margin": 0.03864372611133249,
+    "passed": true
+  },
+  "image": "image.png",
+  "image_sha256": "86a49493a0988089892e3c4ca863082de7c8e3d10501a15e25bc843451994265",
+  "knobs": {
+    "blur_sigma": 0.0,
+    "contrast": 1.0,
+    "size_px": 32.0,
+    "tilt_deg": 0.0
+  },
+  "question": "At what time does the service to GLIMMERHOLT depart? Answer as HH:MM.",
+  "scene_id": "board-41-000002",
+  "schema_version": "1.0",
+  "seed": 927754218,
+  "skill": "lookup_time",
+  "task_id": "board-41-000002-q0",
+  "uses": [
+    "r5/dest",
+    "r5/time"
+  ],
+  "values": {
+    "r0/dest": "IVORSTEAD",
+    "r0/plat": "10",
+    "r0/status": "ON TIME",
+    "r0/time": "20:38",
+    "r1/dest": "SILVER NOOK",
+    "r1/plat": "8",
+    "r1/status": "ON TIME",
+    "r1/time": "20:47",
+    "r2/dest": "FENNOWICK",
+    "r2/plat": "4",
+    "r2/status": "CANCELLED",
+    "r2/time": "21:25",
+    "r3/dest": "SILVER NOOK",
+    "r3/plat": "4",
+    "r3/status": "ON TIME",
+    "r3/time": "21:33",
+    "r4/dest": "NETTLECOMBE",
+    "r4/plat": "1",
+    "r4/status": "ON TIME",
+    "r4/time": "22:03",
+    "r5/dest": "GLIMMERHOLT",
+    "r5/plat": "4",
+    "r5/status": "DELAYED",
+    "r5/time": "22:18"
+  }
+}

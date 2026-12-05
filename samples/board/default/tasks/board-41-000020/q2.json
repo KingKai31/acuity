@@ -1,0 +1,58 @@
+{
+  "aliases": [],
+  "answer": "19:06",
+  "answer_type": "time",
+  "family": "board",
+  "family_version": "1.0",
+  "gates": {
+    "decoded_answer": "19:06",
+    "margin": 0.03863699389444741,
+    "passed": true
+  },
+  "image": "image.png",
+  "image_sha256": "2c026dd52a33fff478527a4e28fba35dda81135178ed28fe607b74aa81b410b1",
+  "knobs": {
+    "blur_sigma": 0.0,
+    "contrast": 1.0,
+    "size_px": 32.0,
+    "tilt_deg": 0.0
+  },
+  "question": "What is the earliest departure time to QUIET MARSH? Answer as HH:MM.",
+  "scene_id": "board-41-000020",
+  "schema_version": "1.0",
+  "seed": 3847081466,
+  "skill": "earliest_to",
+  "task_id": "board-41-000020-q2",
+  "uses": [
+    "r0/dest",
+    "r0/time",
+    "r4/dest",
+    "r4/time"
+  ],
+  "values": {
+    "r0/dest": "QUIET MARSH",
+    "r0/plat": "3",
+    "r0/status": "CANCELLED",
+    "r0/time": "19:06",
+    "r1/dest": "AMBERVOSK",
+    "r1/plat": "4",
+    "r1/status": "DELAYED",
+    "r1/time": "19:11",
+    "r2/dest": "OAKEN DRIFT",
+    "r2/plat": "4",
+    "r2/status": "DELAYED",
+    "r2/time": "19:46",
+    "r3/dest": "RAVENSQUILL",
+    "r3/plat": "8",
+    "r3/status": "ON TIME",
+    "r3/time": "20:31",
+    "r4/dest": "QUIET MARSH",
+    "r4/plat": "10",
+    "r4/status": "CANCELLED",
+    "r4/time": "21:24",
+    "r5/dest": "QUARNHOLM",
+    "r5/plat": "11",
+    "r5/status": "DELAYED",
+    "r5/time": "21:43"
+  }
+}

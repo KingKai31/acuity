@@ -1,0 +1,56 @@
+{
+  "aliases": [],
+  "answer": "4",
+  "answer_type": "number",
+  "family": "board",
+  "family_version": "1.0",
+  "gates": {
+    "decoded_answer": "4",
+    "margin": 0.03864020713537031,
+    "passed": true
+  },
+  "image": "image.png",
+  "image_sha256": "4fba9d8296d53d1a5ac8b622816a5ae167006e2475a7fa27c5142b310b8cffbe",
+  "knobs": {
+    "blur_sigma": 0.0,
+    "contrast": 1.0,
+    "size_px": 32.0,
+    "tilt_deg": 0.0
+  },
+  "question": "From which platform does the service to ELDERQUILL depart? Answer with the number only.",
+  "scene_id": "board-41-000017",
+  "schema_version": "1.0",
+  "seed": 2295952405,
+  "skill": "lookup_platform",
+  "task_id": "board-41-000017-q1",
+  "uses": [
+    "r3/dest",
+    "r3/plat"
+  ],
+  "values": {
+    "r0/dest": "WYRMSFORD",
+    "r0/plat": "11",
+    "r0/status": "CANCELLED",
+    "r0/time": "14:09",
+    "r1/dest": "MISTY QUORN",
+    "r1/plat": "8",
+    "r1/status": "ON TIME",
+    "r1/time": "14:36",
+    "r2/dest": "WYRMSFORD",
+    "r2/plat": "1",
+    "r2/status": "DELAYED",
+    "r2/time": "15:18",
+    "r3/dest": "ELDERQUILL",
+    "r3/plat": "4",
+    "r3/status": "CANCELLED",
+    "r3/time": "15:21",
+    "r4/dest": "LANTERNBY",
+    "r4/plat": "5",
+    "r4/status": "DELAYED",
+    "r4/time": "16:29",
+    "r5/dest": "HARROWFEN",
+    "r5/plat": "2",
+    "r5/status": "CANCELLED",
+    "r5/time": "16:32"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "aliases": [],
+  "answer": "4",
+  "answer_type": "number",
+  "family": "board",
+  "family_version": "1.0",
+  "gates": {
+    "decoded_answer": "4",
+    "margin": 0.03864459198007175,
+    "passed": true
+  },
+  "image": "image.png",
+  "image_sha256": "438788c4d2d377d266b036a9f11099af90ef0d812529cd92f1c4f83c8edd39ca",
+  "knobs": {
+    "blur_sigma": 0.0,
+    "contrast": 1.0,
+    "size_px": 32.0,
+    "tilt_deg": 0.0
+  },
+  "question": "From which platform does the service to XANTHEHOLLOW depart? Answer with the number only.",
+  "scene_id": "board-41-000003",
+  "schema_version": "1.0",
+  "seed": 2887800514,
+  "skill": "lookup_platform",
+  "task_id": "board-41-000003-q1",
+  "uses": [
+    "r3/dest",
+    "r3/plat"
+  ],
+  "values": {
+    "r0/dest": "COPPER VALE",
+    "r0/plat": "1",
+    "r0/status": "DELAYED",
+    "r0/time": "11:28",
+    "r1/dest": "COPPER VALE",
+    "r1/plat": "8",
+    "r1/status": "DELAYED",
+    "r1/time": "11:42",
+    "r2/dest": "WYRMSFORD",
+    "r2/plat": "6",
+    "r2/status": "ON TIME",
+    "r2/time": "12:29",
+    "r3/dest": "XANTHEHOLLOW",
+    "r3/plat": "4",
+    "r3/status": "ON TIME",
+    "r3/time": "12:51",
+    "r4/dest": "ZEPHYRMOUTH",
+    "r4/plat": "3",
+    "r4/status": "CANCELLED",
+    "r4/time": "13:23",
+    "r5/dest": "GILDED FEN",
+    "r5/plat": "6",
+    "r5/status": "CANCELLED",
+    "r5/time": "13:57"
+  }
+}

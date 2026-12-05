@@ -1,0 +1,56 @@
+{
+  "aliases": [],
+  "answer": "19:33",
+  "answer_type": "time",
+  "family": "board",
+  "family_version": "1.0",
+  "gates": {
+    "decoded_answer": "19:33",
+    "margin": 0.03864459198007175,
+    "passed": true
+  },
+  "image": "image.png",
+  "image_sha256": "9043b61fd38125d137aa445b10a6b670f7092e892d981991686a468ba39e31e9",
+  "knobs": {
+    "blur_sigma": 0.0,
+    "contrast": 1.0,
+    "size_px": 32.0,
+    "tilt_deg": 0.0
+  },
+  "question": "At what time does the service to COPPER VALE depart? Answer as HH:MM.",
+  "scene_id": "board-41-000013",
+  "schema_version": "1.0",
+  "seed": 3611048974,
+  "skill": "lookup_time",
+  "task_id": "board-41-000013-q0",
+  "uses": [
+    "r3/dest",
+    "r3/time"
+  ],
+  "values": {
+    "r0/dest": "LANTERNBY",
+    "r0/plat": "5",
+    "r0/status": "DELAYED",
+    "r0/time": "18:43",
+    "r1/dest": "JUNIPERGATE",
+    "r1/plat": "3",
+    "r1/status": "CANCELLED",
+    "r1/time": "18:44",
+    "r2/dest": "JUNIPERGATE",
+    "r2/plat": "7",
+    "r2/status": "ON TIME",
+    "r2/time": "19:07",
+    "r3/dest": "COPPER VALE",
+    "r3/plat": "3",
+    "r3/status": "DELAYED",
+    "r3/time": "19:33",
+    "r4/dest": "HARROWFEN",
+    "r4/plat": "10",
+    "r4/status": "ON TIME",
+    "r4/time": "20:14",
+    "r5/dest": "KESTRELMERE",
+    "r5/plat": "8",
+    "r5/status": "ON TIME",
+    "r5/time": "20:15"
+  }
+}

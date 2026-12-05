@@ -1,0 +1,56 @@
+{
+  "aliases": [],
+  "answer": "12:32",
+  "answer_type": "time",
+  "family": "board",
+  "family_version": "1.0",
+  "gates": {
+    "decoded_answer": "12:32",
+    "margin": 0.03864372611133249,
+    "passed": true
+  },
+  "image": "image.png",
+  "image_sha256": "7061b8f65e99dd9fe18378985f52b0cc9c5d80315e5393b6c0ee14bc15c53b3c",
+  "knobs": {
+    "blur_sigma": 0.0,
+    "contrast": 1.0,
+    "size_px": 32.0,
+    "tilt_deg": 0.0
+  },
+  "question": "At what time does the service to WYRMSFORD depart? Answer as HH:MM.",
+  "scene_id": "board-41-000023",
+  "schema_version": "1.0",
+  "seed": 2731942156,
+  "skill": "lookup_time",
+  "task_id": "board-41-000023-q0",
+  "uses": [
+    "r4/dest",
+    "r4/time"
+  ],
+  "values": {
+    "r0/dest": "AMBERVOSK",
+    "r0/plat": "3",
+    "r0/status": "CANCELLED",
+    "r0/time": "10:34",
+    "r1/dest": "YARROWGLEN",
+    "r1/plat": "1",
+    "r1/status": "ON TIME",
+    "r1/time": "11:18",
+    "r2/dest": "DUSK HOLLOW",
+    "r2/plat": "9",
+    "r2/status": "DELAYED",
+    "r2/time": "12:00",
+    "r3/dest": "ELDERQUILL",
+    "r3/plat": "8",
+    "r3/status": "DELAYED",
+    "r3/time": "12:26",
+    "r4/dest": "WYRMSFORD",
+    "r4/plat": "9",
+    "r4/status": "CANCELLED",
+    "r4/time": "12:32",
+    "r5/dest": "DUSK HOLLOW",
+    "r5/plat": "6",
+    "r5/status": "ON TIME",
+    "r5/time": "12:39"
+  }
+}
