@@ -1,7 +1,7 @@
 # ACUITY CONTRACTS v1 (frozen; only the plan owner changes this file)
 
 ## C0 Stack
-Python 3.12. Runtime deps: numpy, pillow, scipy, matplotlib (exact pins in requirements.txt). Dev: pytest, ruff, mypy (requirements-dev.txt). Eval SDKs: requirements-eval.txt (added later by S6/S7 only). CLI: argparse. No web frameworks. Font: DejaVu Sans Mono bundled at assets/fonts/DejaVuSansMono.ttf with its license file.
+Python 3.11 (dev machine: Windows 11/10 + PowerShell, Python 3.11.9; judges/CI: Linux). Code must run identically on Windows and Linux: pathlib everywhere, manifest paths stored with as_posix(), no shell-specific code, text files LF (.gitattributes `* text=auto eol=lf`, `*.png binary`). Runtime deps: numpy, pillow, scipy, matplotlib (exact pins in requirements.txt). Dev: pytest, ruff, mypy (requirements-dev.txt). Eval SDK: requirements-eval.txt (S6 only): google-genai ONLY. Evaluated models (locked 5 Dec after S2 probe): gemini-3.5-flash-lite and gemini-3.8-flash, free tier, key in env GEMINI_API_KEY. Pacing: ≤1 call per 6 s per model, exponential backoff on 429 and 503 (5 s→60 s, ≤3 retries). Daily quota unmeasured. Documented limitation: both models are from one provider (OpenAI key had no credit; GitHub Models retired 30 Jul 2026; no Anthropic API key), so findings compare two capability tiers of one vendor, not vendors. CLI: argparse. No web frameworks. Font: DejaVu Sans Mono bundled at assets/fonts/DejaVuSansMono.ttf with its license file.
 
 ## C1 Layout
 ```
@@ -122,5 +122,6 @@ wilson_interval(k, n, z=1.959964) -> (lo, hi); mcnemar_exact(b, c) -> two-sided 
 ## C11 Quality bar (every session)
 ruff check . && ruff format --check . && mypy acuity && pytest -q all pass. Type hints everywhere in acuity/. No print() in library code (use logging); CLI prints. Errors raise AcuityError subclasses with clear messages. No network access in tests or selftest. No secrets in code, logs, or commits.
 
-## C12 Docker
-python:3.12-slim-bookworm base, non-root user, pip install --no-cache-dir -r requirements.txt, PYTHONHASHSEED=0, CMD ["python","-m","acuity","selftest"]. Must pass with `docker run --rm --network none acuity`.
+## C12 Docker and CI
+Docker is not available on the dev machine. The Dockerfile is still required (judges run submissions in a standardized Docker environment, per the official guide) and is verified by GitHub Actions on every push: .github/workflows/ci.yml runs on ubuntu-latest: ruff, mypy, pytest, `python -m acuity selftest`, then `docker build -t acuity .` and `docker run --rm --network none acuity`. The Actions run URL is the Docker evidence. Reference platform for published sample hashes = the Linux CI run.
+python:3.11-slim-bookworm base, non-root user, pip install --no-cache-dir -r requirements.txt, PYTHONHASHSEED=0, CMD ["python","-m","acuity","selftest"]. Must pass with `docker run --rm --network none acuity`.

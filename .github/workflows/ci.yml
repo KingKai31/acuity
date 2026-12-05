@@ -1,0 +1,24 @@
+name: ci
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  ci:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.11"
+      - run: pip install -r requirements-dev.txt
+      - run: ruff check .
+      - run: ruff format --check .
+      - run: mypy acuity
+      - run: pytest -q
+      - run: python -m acuity selftest
+      - run: docker build -t acuity .
+      - name: docker selftest without network
+        shell: bash
+        run: docker run --rm --network none acuity | tee selftest.log && grep -qx "ACUITY SELFTEST: PASS" selftest.log

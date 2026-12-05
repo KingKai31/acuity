@@ -1,14 +1,13 @@
 # ACUITY
 
-Python 3.12 visual task factory (Innodata AI Hackathon, Track 2). Seeded families render scenes,
+Python 3.11 visual task factory (Innodata AI Hackathon, Track 2). Seeded families render scenes,
 degrade them (contrast, blur, tilt), and publish a question only if gates G1-G4 pass: an
 independent pixel decoder must recover the answer. Mutation testing proves the gates reject
 wrong answers and damaged images. Psychophysics, eval and report plug in on top.
 
 ## Contracts
 
-Contracts are frozen: see `CONTRACTS.md` at the repo root (prompts may call it
-`docs/CONTRACTS.md`). Only the plan owner changes it.
+Contracts are frozen: see `docs/CONTRACTS.md`. Only the plan owner changes it.
 
 ## Quality bar (C11)
 
@@ -16,10 +15,10 @@ Contracts are frozen: see `CONTRACTS.md` at the repo root (prompts may call it
 everywhere in `acuity/`. No `print()` in library code (use logging; the CLI prints). Errors raise
 `AcuityError` subclasses with clear messages. No network access in tests or selftest.
 
-Python 3.12 is required. Without it on the host, run the checks in a container:
+Python 3.11 is the target. Local setup (PowerShell):
 
-    docker run --rm -v "${PWD}:/src" -w /src python:3.12-slim-bookworm sh -c \
-      "pip install -q -r requirements-dev.txt && ruff check . && mypy acuity && pytest -q"
+    py -3.11 -m venv .venv
+    .venv\Scripts\python -m pip install -r requirements-dev.txt
 
 ## Session rules
 
