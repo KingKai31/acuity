@@ -1,0 +1,1 @@
+"""ACUITY psychophysics package."""

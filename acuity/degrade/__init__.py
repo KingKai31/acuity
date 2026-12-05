@@ -1,0 +1,1 @@
+"""ACUITY degrade package."""
