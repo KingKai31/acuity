@@ -19,7 +19,9 @@ N_BOOT = 200
 BETA_U = 0.4
 LAM = 0.02
 SEED = 20261205
-CONFIG = StaircaseConfig(knob=KNOB, start_value=0.5, initial_step_u=1.6, min_step_u=0.2)
+CONFIG = StaircaseConfig(
+    knob=KNOB, start_value=0.5, initial_step_u=1.6, min_step_u=0.2, min_trials=80
+)
 
 
 def _one_run(index: int) -> tuple[bool, float, float]:
@@ -29,7 +31,9 @@ def _one_run(index: int) -> tuple[bool, float, float]:
     truth = threshold_u(Fit(alpha, BETA_U, LAM, 0.0, 0.0, True), P_TWO_DOWN)
     run = run_staircase(CONFIG, SimulatedObserver(alpha, BETA_U, 0.0, LAM, rng, knob=KNOB))
     fit = fit_psychometric(run.u, run.correct, 0.0)
-    lo, hi, _ = parametric_bootstrap_ci(fit, CONFIG, 0.0, B=N_BOOT, seed=int(rng.integers(2**32)))
+    lo, hi, _ = parametric_bootstrap_ci(
+        fit, CONFIG, 0.0, B=N_BOOT, seed=int(rng.integers(2**32)), u=run.u, correct=run.correct
+    )
     return (
         lo <= from_u(KNOB, truth) <= hi,
         threshold_u(fit, P_TWO_DOWN) - truth,

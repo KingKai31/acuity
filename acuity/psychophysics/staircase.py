@@ -21,7 +21,8 @@ class StaircaseConfig:
     n_down: int = 2
     n_up: int = 1
     step_halving_after_reversals: tuple[int, ...] = (2, 4)
-    max_trials: int = 60
+    min_trials: int = 60  # reversal target cannot stop a run earlier
+    max_trials: int = 80
     target_reversals: int = 12
     discard_reversals: int = 4
 
@@ -35,6 +36,8 @@ class StaircaseConfig:
             raise UsageError("n_down, n_up, max_trials, target_reversals must be >= 1")
         if self.discard_reversals < 0:
             raise UsageError("discard_reversals must be >= 0")
+        if not 0 <= self.min_trials <= self.max_trials:
+            raise UsageError("need 0 <= min_trials <= max_trials")
 
 
 @dataclass(frozen=True, slots=True)
@@ -74,21 +77,17 @@ def run_staircase(
         floor_hit = floor_hit or floor_run >= BOUND_HIT_RUN
         ceiling_hit = ceiling_hit or ceiling_run >= BOUND_HIT_RUN
         n_right, n_wrong = (n_right + 1, 0) if ok else (0, n_wrong + 1)
-        if n_right >= config.n_down:
-            move = 1
-        elif n_wrong >= config.n_up:
-            move = -1
-        else:
-            continue
-        n_right = n_wrong = 0
-        if direction and move != direction:
-            reversals.append(i)
-            if len(reversals) in config.step_halving_after_reversals:
-                step = max(step / 2, config.min_step_u)
-            if len(reversals) >= config.target_reversals:
-                reason = "target_reversals"
-                break
-        direction = move
+        move = 1 if n_right >= config.n_down else -1 if n_wrong >= config.n_up else 0
+        if move:
+            n_right = n_wrong = 0
+            if direction and move != direction:
+                reversals.append(i)
+                if len(reversals) in config.step_halving_after_reversals:
+                    step = max(step / 2, config.min_step_u)
+            direction = move
+        if len(reversals) >= config.target_reversals and i + 1 >= config.min_trials:
+            reason = "target_reversals"
+            break
         level = min(max(level + move * step, easiest), hardest)
     kept = [levels[i] for i in reversals[config.discard_reversals :]]
     estimate = from_u(config.knob, sum(kept) / len(kept)) if kept else math.nan

@@ -1,4 +1,5 @@
 import math
+from dataclasses import replace
 
 import numpy as np
 import pytest
@@ -20,6 +21,7 @@ from acuity.psychophysics import (
     u_bounds,
     within_target,
 )
+from acuity.psychophysics.bootstrap import bca_levels
 
 CONFIG = StaircaseConfig(knob="blur_sigma", start_value=2.0, initial_step_u=0.8, min_step_u=0.2)
 
@@ -48,7 +50,20 @@ def test_staircase_rule_reversals_and_halving() -> None:
 def test_target_reversals_stop() -> None:
     result = run_staircase(CONFIG, lambda value, i: i % 3 != 2)
     assert result.stopped_reason == "target_reversals"
-    assert len(result.reversal_indices) == CONFIG.target_reversals
+    assert len(result.reversal_indices) >= CONFIG.target_reversals
+    assert len(result.u) == CONFIG.min_trials == 60
+
+
+def test_reversal_target_stops_without_floor() -> None:
+    config = replace(CONFIG, min_trials=0)
+    result = run_staircase(config, lambda value, i: i % 3 != 2)
+    assert len(result.reversal_indices) == config.target_reversals
+    assert len(result.u) < 60
+
+
+def test_bca_levels() -> None:
+    assert bca_levels(0.0, 0.0) == pytest.approx([0.025, 0.975])
+    assert (bca_levels(0.3, 0.0) > [0.025, 0.975]).all()
 
 
 @pytest.mark.parametrize("answer", [True, False])
@@ -83,8 +98,11 @@ def test_threshold_out_of_range(p_target: float) -> None:
 
 def test_bootstrap_deterministic() -> None:
     fit = Fit(3.0, 0.4, 0.02, 0, 0, True)
-    first = parametric_bootstrap_ci(fit, CONFIG, 0.0, B=20, seed=5)
-    again = parametric_bootstrap_ci(fit, CONFIG, 0.0, B=20, seed=5)
+    run = run_staircase(CONFIG, lambda value, i: i % 3 != 2)
+    first, again = (
+        parametric_bootstrap_ci(fit, CONFIG, 0.0, B=20, seed=5, u=run.u, correct=run.correct)
+        for _ in range(2)
+    )
     assert first[:2] == again[:2]
     assert np.array_equal(first[2], again[2])
     assert first[0] <= first[1]
