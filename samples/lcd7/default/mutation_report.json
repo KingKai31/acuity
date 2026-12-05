@@ -1,0 +1,41 @@
+{
+  "kinds": {
+    "claim_other_answer": {
+      "kill_rate": 1.0,
+      "killed": 120,
+      "survivors": [],
+      "total": 120
+    },
+    "claim_perturbed": {
+      "kill_rate": 1.0,
+      "killed": 120,
+      "survivors": [],
+      "total": 120
+    },
+    "compare_flip": {
+      "kill_rate": 1.0,
+      "killed": 30,
+      "survivors": [],
+      "total": 30
+    },
+    "erase_digit": {
+      "kill_rate": 1.0,
+      "killed": 120,
+      "survivors": [],
+      "total": 120
+    },
+    "segment_flip": {
+      "kill_rate": 1.0,
+      "killed": 120,
+      "survivors": [],
+      "total": 120
+    },
+    "swap_fields": {
+      "kill_rate": 1.0,
+      "killed": 60,
+      "survivors": [],
+      "total": 60
+    }
+  },
+  "n_tasks": 120
+}

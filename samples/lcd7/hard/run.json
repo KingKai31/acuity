@@ -1,0 +1,14 @@
+{
+  "acuity_version": "0.1.0",
+  "family": "lcd7",
+  "knobs": {
+    "blur_sigma": 1.5,
+    "contrast": 0.3,
+    "size_px": 10.0,
+    "tilt_deg": 30.0
+  },
+  "knobs_mode": "fixed",
+  "n_scenes": 30,
+  "root_seed": 42,
+  "schema_version": "1.0"
+}
