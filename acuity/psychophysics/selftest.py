@@ -2,8 +2,11 @@
 
 from __future__ import annotations
 
+import multiprocessing
 import os
+from collections.abc import Iterator
 from concurrent.futures import ProcessPoolExecutor
+from contextlib import contextmanager
 
 import numpy as np
 
@@ -41,9 +44,27 @@ def _one_run(index: int) -> tuple[bool, float, float]:
     )
 
 
+@contextmanager
+def _single_threaded_blas() -> Iterator[None]:
+    """Workers inherit this environment; one BLAS thread each avoids oversubscription."""
+    names = ("OPENBLAS_NUM_THREADS", "OMP_NUM_THREADS", "MKL_NUM_THREADS")
+    saved = {name: os.environ.get(name) for name in names}
+    os.environ.update(dict.fromkeys(names, "1"))
+    try:
+        yield
+    finally:
+        for name, value in saved.items():
+            if value is None:
+                del os.environ[name]
+            else:
+                os.environ[name] = value
+
+
 def selftest_hook() -> tuple[bool, str]:
     workers = min(4, os.cpu_count() or 1)
-    with ProcessPoolExecutor(max_workers=workers) as pool:
+    # spawn, not the Linux default fork: forking a parent with live BLAS threads can hang.
+    context = multiprocessing.get_context("spawn")
+    with _single_threaded_blas(), ProcessPoolExecutor(workers, mp_context=context) as pool:
         results = list(pool.map(_one_run, range(N_RUNS)))
     coverage = sum(r[0] for r in results) / N_RUNS
     fit_bias = float(np.mean([r[1] for r in results]))
