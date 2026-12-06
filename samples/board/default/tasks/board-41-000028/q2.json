@@ -1,0 +1,58 @@
+{
+  "aliases": [],
+  "answer": "12:22",
+  "answer_type": "time",
+  "family": "board",
+  "family_version": "1.0",
+  "gates": {
+    "decoded_answer": "12:22",
+    "margin": 0.03864372611133249,
+    "passed": true
+  },
+  "image": "image.png",
+  "image_sha256": "5217fe2926e2b502b58740a4d1757753b109e813266d394d15173746ab88c8f4",
+  "knobs": {
+    "blur_sigma": 0.0,
+    "contrast": 1.0,
+    "size_px": 32.0,
+    "tilt_deg": 0.0
+  },
+  "question": "What is the earliest departure time to IVORSTEAD? Answer as HH:MM.",
+  "scene_id": "board-41-000028",
+  "schema_version": "1.0",
+  "seed": 1019886605,
+  "skill": "earliest_to",
+  "task_id": "board-41-000028-q2",
+  "uses": [
+    "r2/dest",
+    "r2/time",
+    "r3/dest",
+    "r3/time"
+  ],
+  "values": {
+    "r0/dest": "QUARNHOLM",
+    "r0/plat": "11",
+    "r0/status": "DELAYED",
+    "r0/time": "10:52",
+    "r1/dest": "COPPER VALE",
+    "r1/plat": "7",
+    "r1/status": "CANCELLED",
+    "r1/time": "11:34",
+    "r2/dest": "IVORSTEAD",
+    "r2/plat": "8",
+    "r2/status": "CANCELLED",
+    "r2/time": "12:22",
+    "r3/dest": "IVORSTEAD",
+    "r3/plat": "5",
+    "r3/status": "DELAYED",
+    "r3/time": "12:34",
+    "r4/dest": "WYRMSFORD",
+    "r4/plat": "7",
+    "r4/status": "DELAYED",
+    "r4/time": "12:43",
+    "r5/dest": "DUSK HOLLOW",
+    "r5/plat": "3",
+    "r5/status": "ON TIME",
+    "r5/time": "13:03"
+  }
+}

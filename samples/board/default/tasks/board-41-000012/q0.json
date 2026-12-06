@@ -1,0 +1,56 @@
+{
+  "aliases": [],
+  "answer": "13:09",
+  "answer_type": "time",
+  "family": "board",
+  "family_version": "1.0",
+  "gates": {
+    "decoded_answer": "13:09",
+    "margin": 0.06586826123044531,
+    "passed": true
+  },
+  "image": "image.png",
+  "image_sha256": "63217ae476d71929ce4aef13e36b98482b2f22e833432d5355c0249e4f7dcf40",
+  "knobs": {
+    "blur_sigma": 0.0,
+    "contrast": 1.0,
+    "size_px": 32.0,
+    "tilt_deg": 0.0
+  },
+  "question": "At what time does the service to LARK SPINDLE depart? Answer as HH:MM.",
+  "scene_id": "board-41-000012",
+  "schema_version": "1.0",
+  "seed": 3056667630,
+  "skill": "lookup_time",
+  "task_id": "board-41-000012-q0",
+  "uses": [
+    "r0/dest",
+    "r0/time"
+  ],
+  "values": {
+    "r0/dest": "LARK SPINDLE",
+    "r0/plat": "9",
+    "r0/status": "ON TIME",
+    "r0/time": "13:09",
+    "r1/dest": "IRON TARN",
+    "r1/plat": "10",
+    "r1/status": "DELAYED",
+    "r1/time": "13:57",
+    "r2/dest": "GILDED FEN",
+    "r2/plat": "2",
+    "r2/status": "ON TIME",
+    "r2/time": "14:41",
+    "r3/dest": "IRON TARN",
+    "r3/plat": "8",
+    "r3/status": "ON TIME",
+    "r3/time": "15:02",
+    "r4/dest": "HARROWFEN",
+    "r4/plat": "2",
+    "r4/status": "DELAYED",
+    "r4/time": "15:05",
+    "r5/dest": "QUARNHOLM",
+    "r5/plat": "7",
+    "r5/status": "CANCELLED",
+    "r5/time": "15:34"
+  }
+}

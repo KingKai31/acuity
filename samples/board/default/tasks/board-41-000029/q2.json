@@ -1,0 +1,58 @@
+{
+  "aliases": [],
+  "answer": "20:23",
+  "answer_type": "time",
+  "family": "board",
+  "family_version": "1.0",
+  "gates": {
+    "decoded_answer": "20:23",
+    "margin": 0.06587044914750839,
+    "passed": true
+  },
+  "image": "image.png",
+  "image_sha256": "e076e1b00ea6c982a697652b840be6e5bfb44e561a772691bb6ff286c70f8e2c",
+  "knobs": {
+    "blur_sigma": 0.0,
+    "contrast": 1.0,
+    "size_px": 32.0,
+    "tilt_deg": 0.0
+  },
+  "question": "What is the earliest departure time to CALDERWYN? Answer as HH:MM.",
+  "scene_id": "board-41-000029",
+  "schema_version": "1.0",
+  "seed": 534910813,
+  "skill": "earliest_to",
+  "task_id": "board-41-000029-q2",
+  "uses": [
+    "r2/dest",
+    "r2/time",
+    "r5/dest",
+    "r5/time"
+  ],
+  "values": {
+    "r0/dest": "WYRMSFORD",
+    "r0/plat": "5",
+    "r0/status": "DELAYED",
+    "r0/time": "19:28",
+    "r1/dest": "OAKEN DRIFT",
+    "r1/plat": "6",
+    "r1/status": "ON TIME",
+    "r1/time": "19:53",
+    "r2/dest": "CALDERWYN",
+    "r2/plat": "4",
+    "r2/status": "DELAYED",
+    "r2/time": "20:23",
+    "r3/dest": "FENNOWICK",
+    "r3/plat": "3",
+    "r3/status": "DELAYED",
+    "r3/time": "21:00",
+    "r4/dest": "FROST BARROW",
+    "r4/plat": "1",
+    "r4/status": "DELAYED",
+    "r4/time": "21:09",
+    "r5/dest": "CALDERWYN",
+    "r5/plat": "4",
+    "r5/status": "CANCELLED",
+    "r5/time": "21:32"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "aliases": [],
+  "answer": "7",
+  "answer_type": "number",
+  "family": "board",
+  "family_version": "1.0",
+  "gates": {
+    "decoded_answer": "7",
+    "margin": 0.03864459198007175,
+    "passed": true
+  },
+  "image": "image.png",
+  "image_sha256": "ef31d0f09b35ed6ef07b77ce1fc59509734454ce454446ff42a139418fc366f4",
+  "knobs": {
+    "blur_sigma": 0.0,
+    "contrast": 1.0,
+    "size_px": 32.0,
+    "tilt_deg": 0.0
+  },
+  "question": "From which platform does the service to NETTLECOMBE depart? Answer with the number only.",
+  "scene_id": "board-41-000006",
+  "schema_version": "1.0",
+  "seed": 140255307,
+  "skill": "lookup_platform",
+  "task_id": "board-41-000006-q1",
+  "uses": [
+    "r5/dest",
+    "r5/plat"
+  ],
+  "values": {
+    "r0/dest": "LANTERNBY",
+    "r0/plat": "8",
+    "r0/status": "DELAYED",
+    "r0/time": "05:51",
+    "r1/dest": "KESTRELMERE",
+    "r1/plat": "2",
+    "r1/status": "CANCELLED",
+    "r1/time": "06:13",
+    "r2/dest": "FENNOWICK",
+    "r2/plat": "4",
+    "r2/status": "CANCELLED",
+    "r2/time": "06:28",
+    "r3/dest": "LANTERNBY",
+    "r3/plat": "1",
+    "r3/status": "ON TIME",
+    "r3/time": "06:57",
+    "r4/dest": "WILLOW CRAG",
+    "r4/plat": "11",
+    "r4/status": "DELAYED",
+    "r4/time": "07:33",
+    "r5/dest": "NETTLECOMBE",
+    "r5/plat": "7",
+    "r5/status": "CANCELLED",
+    "r5/time": "08:05"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "aliases": [],
+  "answer": "3",
+  "answer_type": "number",
+  "family": "board",
+  "family_version": "1.0",
+  "gates": {
+    "decoded_answer": "3",
+    "margin": 0.16718369131084376,
+    "passed": true
+  },
+  "image": "image.png",
+  "image_sha256": "8fea27431a3c0ae1bcdd8ced89d9cd485cc0035bfa946c35b01b68558f9117e1",
+  "knobs": {
+    "blur_sigma": 0.0,
+    "contrast": 1.0,
+    "size_px": 32.0,
+    "tilt_deg": 0.0
+  },
+  "question": "From which platform does the service to LARK SPINDLE depart? Answer with the number only.",
+  "scene_id": "board-41-000016",
+  "schema_version": "1.0",
+  "seed": 1421902824,
+  "skill": "lookup_platform",
+  "task_id": "board-41-000016-q1",
+  "uses": [
+    "r1/dest",
+    "r1/plat"
+  ],
+  "values": {
+    "r0/dest": "GLIMMERHOLT",
+    "r0/plat": "11",
+    "r0/status": "ON TIME",
+    "r0/time": "18:46",
+    "r1/dest": "LARK SPINDLE",
+    "r1/plat": "3",
+    "r1/status": "ON TIME",
+    "r1/time": "18:57",
+    "r2/dest": "GLIMMERHOLT",
+    "r2/plat": "1",
+    "r2/status": "CANCELLED",
+    "r2/time": "19:01",
+    "r3/dest": "CALDERWYN",
+    "r3/plat": "4",
+    "r3/status": "ON TIME",
+    "r3/time": "19:23",
+    "r4/dest": "ORRINDALE",
+    "r4/plat": "11",
+    "r4/status": "DELAYED",
+    "r4/time": "20:04",
+    "r5/dest": "OAKEN DRIFT",
+    "r5/plat": "8",
+    "r5/status": "ON TIME",
+    "r5/time": "20:25"
+  }
+}

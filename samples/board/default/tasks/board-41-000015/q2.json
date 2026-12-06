@@ -1,0 +1,58 @@
+{
+  "aliases": [],
+  "answer": "10:58",
+  "answer_type": "time",
+  "family": "board",
+  "family_version": "1.0",
+  "gates": {
+    "decoded_answer": "10:58",
+    "margin": 0.06586826123044531,
+    "passed": true
+  },
+  "image": "image.png",
+  "image_sha256": "4d37822b0aa074be998202075555ef12d58d9c0a533c423ffedf0b4616d1ef5f",
+  "knobs": {
+    "blur_sigma": 0.0,
+    "contrast": 1.0,
+    "size_px": 32.0,
+    "tilt_deg": 0.0
+  },
+  "question": "What is the earliest departure time to EMBER REACH? Answer as HH:MM.",
+  "scene_id": "board-41-000015",
+  "schema_version": "1.0",
+  "seed": 2532734233,
+  "skill": "earliest_to",
+  "task_id": "board-41-000015-q2",
+  "uses": [
+    "r0/dest",
+    "r0/time",
+    "r5/dest",
+    "r5/time"
+  ],
+  "values": {
+    "r0/dest": "EMBER REACH",
+    "r0/plat": "6",
+    "r0/status": "CANCELLED",
+    "r0/time": "10:58",
+    "r1/dest": "UMBERLYNN",
+    "r1/plat": "7",
+    "r1/status": "CANCELLED",
+    "r1/time": "11:39",
+    "r2/dest": "AMBERVOSK",
+    "r2/plat": "11",
+    "r2/status": "DELAYED",
+    "r2/time": "12:15",
+    "r3/dest": "CALDERWYN",
+    "r3/plat": "2",
+    "r3/status": "DELAYED",
+    "r3/time": "12:42",
+    "r4/dest": "KESTRELMERE",
+    "r4/plat": "6",
+    "r4/status": "CANCELLED",
+    "r4/time": "13:06",
+    "r5/dest": "EMBER REACH",
+    "r5/plat": "3",
+    "r5/status": "ON TIME",
+    "r5/time": "13:16"
+  }
+}

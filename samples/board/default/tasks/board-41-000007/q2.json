@@ -1,0 +1,58 @@
+{
+  "aliases": [],
+  "answer": "14:08",
+  "answer_type": "time",
+  "family": "board",
+  "family_version": "1.0",
+  "gates": {
+    "decoded_answer": "14:08",
+    "margin": 0.03864372611133249,
+    "passed": true
+  },
+  "image": "image.png",
+  "image_sha256": "88dea794bf73836eb603e1014cebf7d398cfafab60ec9fca2be19faa9e9fca81",
+  "knobs": {
+    "blur_sigma": 0.0,
+    "contrast": 1.0,
+    "size_px": 32.0,
+    "tilt_deg": 0.0
+  },
+  "question": "What is the earliest departure time to VELLACOURT? Answer as HH:MM.",
+  "scene_id": "board-41-000007",
+  "schema_version": "1.0",
+  "seed": 2462424523,
+  "skill": "earliest_to",
+  "task_id": "board-41-000007-q2",
+  "uses": [
+    "r0/dest",
+    "r0/time",
+    "r1/dest",
+    "r1/time"
+  ],
+  "values": {
+    "r0/dest": "VELLACOURT",
+    "r0/plat": "10",
+    "r0/status": "CANCELLED",
+    "r0/time": "14:08",
+    "r1/dest": "VELLACOURT",
+    "r1/plat": "7",
+    "r1/status": "CANCELLED",
+    "r1/time": "14:21",
+    "r2/dest": "QUIET MARSH",
+    "r2/plat": "12",
+    "r2/status": "DELAYED",
+    "r2/time": "15:26",
+    "r3/dest": "XANTHEHOLLOW",
+    "r3/plat": "12",
+    "r3/status": "ON TIME",
+    "r3/time": "15:28",
+    "r4/dest": "COPPER VALE",
+    "r4/plat": "11",
+    "r4/status": "DELAYED",
+    "r4/time": "16:01",
+    "r5/dest": "GILDED FEN",
+    "r5/plat": "10",
+    "r5/status": "ON TIME",
+    "r5/time": "16:46"
+  }
+}

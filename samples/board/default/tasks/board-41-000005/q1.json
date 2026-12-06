@@ -1,0 +1,56 @@
+{
+  "aliases": [],
+  "answer": "8",
+  "answer_type": "number",
+  "family": "board",
+  "family_version": "1.0",
+  "gates": {
+    "decoded_answer": "8",
+    "margin": 0.11711046086337695,
+    "passed": true
+  },
+  "image": "image.png",
+  "image_sha256": "2a2268828e566451faac45679f7fc06f9f0d68c3cf72e993940b896221748c96",
+  "knobs": {
+    "blur_sigma": 0.0,
+    "contrast": 1.0,
+    "size_px": 32.0,
+    "tilt_deg": 0.0
+  },
+  "question": "From which platform does the service to EMBER REACH depart? Answer with the number only.",
+  "scene_id": "board-41-000005",
+  "schema_version": "1.0",
+  "seed": 3108940851,
+  "skill": "lookup_platform",
+  "task_id": "board-41-000005-q1",
+  "uses": [
+    "r3/dest",
+    "r3/plat"
+  ],
+  "values": {
+    "r0/dest": "JUNIPERGATE",
+    "r0/plat": "3",
+    "r0/status": "CANCELLED",
+    "r0/time": "05:09",
+    "r1/dest": "QUARNHOLM",
+    "r1/plat": "11",
+    "r1/status": "ON TIME",
+    "r1/time": "05:25",
+    "r2/dest": "YARROWGLEN",
+    "r2/plat": "4",
+    "r2/status": "DELAYED",
+    "r2/time": "05:31",
+    "r3/dest": "EMBER REACH",
+    "r3/plat": "8",
+    "r3/status": "DELAYED",
+    "r3/time": "05:43",
+    "r4/dest": "PELLIWICK",
+    "r4/plat": "5",
+    "r4/status": "DELAYED",
+    "r4/time": "06:40",
+    "r5/dest": "JUNIPERGATE",
+    "r5/plat": "9",
+    "r5/status": "ON TIME",
+    "r5/time": "07:03"
+  }
+}

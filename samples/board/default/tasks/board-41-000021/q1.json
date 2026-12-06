@@ -1,0 +1,56 @@
+{
+  "aliases": [],
+  "answer": "9",
+  "answer_type": "number",
+  "family": "board",
+  "family_version": "1.0",
+  "gates": {
+    "decoded_answer": "9",
+    "margin": 0.11712901847742785,
+    "passed": true
+  },
+  "image": "image.png",
+  "image_sha256": "257c148e6f527f12a1a7deb3ffdcc8d0230bb43b33557c21f880e49138a2bf30",
+  "knobs": {
+    "blur_sigma": 0.0,
+    "contrast": 1.0,
+    "size_px": 32.0,
+    "tilt_deg": 0.0
+  },
+  "question": "From which platform does the service to LANTERNBY depart? Answer with the number only.",
+  "scene_id": "board-41-000021",
+  "schema_version": "1.0",
+  "seed": 3873312672,
+  "skill": "lookup_platform",
+  "task_id": "board-41-000021-q1",
+  "uses": [
+    "r5/dest",
+    "r5/plat"
+  ],
+  "values": {
+    "r0/dest": "VELLACOURT",
+    "r0/plat": "2",
+    "r0/status": "DELAYED",
+    "r0/time": "08:14",
+    "r1/dest": "CALDERWYN",
+    "r1/plat": "12",
+    "r1/status": "DELAYED",
+    "r1/time": "08:34",
+    "r2/dest": "GLIMMERHOLT",
+    "r2/plat": "9",
+    "r2/status": "CANCELLED",
+    "r2/time": "08:46",
+    "r3/dest": "THISTLEVANE",
+    "r3/plat": "6",
+    "r3/status": "DELAYED",
+    "r3/time": "08:56",
+    "r4/dest": "THISTLEVANE",
+    "r4/plat": "4",
+    "r4/status": "ON TIME",
+    "r4/time": "09:35",
+    "r5/dest": "LANTERNBY",
+    "r5/plat": "9",
+    "r5/status": "DELAYED",
+    "r5/time": "09:37"
+  }
+}

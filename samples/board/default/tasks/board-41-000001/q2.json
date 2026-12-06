@@ -1,0 +1,58 @@
+{
+  "aliases": [],
+  "answer": "09:06",
+  "answer_type": "time",
+  "family": "board",
+  "family_version": "1.0",
+  "gates": {
+    "decoded_answer": "09:06",
+    "margin": 0.06586826123044531,
+    "passed": true
+  },
+  "image": "image.png",
+  "image_sha256": "d08ca12d707cbcbace68358fce68cff367ed7e3129c54e8ea20d4b614ed5988f",
+  "knobs": {
+    "blur_sigma": 0.0,
+    "contrast": 1.0,
+    "size_px": 32.0,
+    "tilt_deg": 0.0
+  },
+  "question": "What is the earliest departure time to LARK SPINDLE? Answer as HH:MM.",
+  "scene_id": "board-41-000001",
+  "schema_version": "1.0",
+  "seed": 1794122065,
+  "skill": "earliest_to",
+  "task_id": "board-41-000001-q2",
+  "uses": [
+    "r0/dest",
+    "r0/time",
+    "r3/dest",
+    "r3/time"
+  ],
+  "values": {
+    "r0/dest": "LARK SPINDLE",
+    "r0/plat": "10",
+    "r0/status": "CANCELLED",
+    "r0/time": "09:06",
+    "r1/dest": "HARROWFEN",
+    "r1/plat": "3",
+    "r1/status": "ON TIME",
+    "r1/time": "09:18",
+    "r2/dest": "QUIET MARSH",
+    "r2/plat": "5",
+    "r2/status": "ON TIME",
+    "r2/time": "10:02",
+    "r3/dest": "LARK SPINDLE",
+    "r3/plat": "8",
+    "r3/status": "ON TIME",
+    "r3/time": "10:11",
+    "r4/dest": "GLIMMERHOLT",
+    "r4/plat": "11",
+    "r4/status": "CANCELLED",
+    "r4/time": "10:45",
+    "r5/dest": "PELLIWICK",
+    "r5/plat": "4",
+    "r5/status": "CANCELLED",
+    "r5/time": "10:54"
+  }
+}

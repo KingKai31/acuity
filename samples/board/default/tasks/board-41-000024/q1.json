@@ -1,0 +1,56 @@
+{
+  "aliases": [],
+  "answer": "3",
+  "answer_type": "number",
+  "family": "board",
+  "family_version": "1.0",
+  "gates": {
+    "decoded_answer": "3",
+    "margin": 0.03864372611133249,
+    "passed": true
+  },
+  "image": "image.png",
+  "image_sha256": "c43967aaa02dfd29ebce2d6685ee77d9238e707b6d1cea138fa276a2379c87b2",
+  "knobs": {
+    "blur_sigma": 0.0,
+    "contrast": 1.0,
+    "size_px": 32.0,
+    "tilt_deg": 0.0
+  },
+  "question": "From which platform does the service to NETTLECOMBE depart? Answer with the number only.",
+  "scene_id": "board-41-000024",
+  "schema_version": "1.0",
+  "seed": 2413949935,
+  "skill": "lookup_platform",
+  "task_id": "board-41-000024-q1",
+  "uses": [
+    "r5/dest",
+    "r5/plat"
+  ],
+  "values": {
+    "r0/dest": "ORRINDALE",
+    "r0/plat": "1",
+    "r0/status": "ON TIME",
+    "r0/time": "10:12",
+    "r1/dest": "HARROWFEN",
+    "r1/plat": "6",
+    "r1/status": "DELAYED",
+    "r1/time": "10:24",
+    "r2/dest": "ORRINDALE",
+    "r2/plat": "5",
+    "r2/status": "ON TIME",
+    "r2/time": "11:09",
+    "r3/dest": "YARROWGLEN",
+    "r3/plat": "10",
+    "r3/status": "DELAYED",
+    "r3/time": "11:34",
+    "r4/dest": "HOLLOW PIKE",
+    "r4/plat": "1",
+    "r4/status": "CANCELLED",
+    "r4/time": "11:51",
+    "r5/dest": "NETTLECOMBE",
+    "r5/plat": "3",
+    "r5/status": "DELAYED",
+    "r5/time": "12:05"
+  }
+}

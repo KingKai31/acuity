@@ -1,0 +1,58 @@
+{
+  "aliases": [],
+  "answer": "15:07",
+  "answer_type": "time",
+  "family": "board",
+  "family_version": "1.0",
+  "gates": {
+    "decoded_answer": "15:07",
+    "margin": 0.03864372611133249,
+    "passed": true
+  },
+  "image": "image.png",
+  "image_sha256": "180c46ee7bb8ddce62dd339e82e2002c230bd651d71e2790abc673cd6958a54a",
+  "knobs": {
+    "blur_sigma": 0.0,
+    "contrast": 1.0,
+    "size_px": 32.0,
+    "tilt_deg": 0.0
+  },
+  "question": "What is the earliest departure time to SALTMARROW? Answer as HH:MM.",
+  "scene_id": "board-41-000018",
+  "schema_version": "1.0",
+  "seed": 3879399340,
+  "skill": "earliest_to",
+  "task_id": "board-41-000018-q2",
+  "uses": [
+    "r3/dest",
+    "r3/time",
+    "r4/dest",
+    "r4/time"
+  ],
+  "values": {
+    "r0/dest": "LARK SPINDLE",
+    "r0/plat": "12",
+    "r0/status": "ON TIME",
+    "r0/time": "13:04",
+    "r1/dest": "OAKEN DRIFT",
+    "r1/plat": "11",
+    "r1/status": "DELAYED",
+    "r1/time": "13:51",
+    "r2/dest": "HARROWFEN",
+    "r2/plat": "6",
+    "r2/status": "DELAYED",
+    "r2/time": "14:40",
+    "r3/dest": "SALTMARROW",
+    "r3/plat": "5",
+    "r3/status": "ON TIME",
+    "r3/time": "15:07",
+    "r4/dest": "SALTMARROW",
+    "r4/plat": "11",
+    "r4/status": "ON TIME",
+    "r4/time": "15:25",
+    "r5/dest": "BRINDLEMOOR",
+    "r5/plat": "10",
+    "r5/status": "ON TIME",
+    "r5/time": "15:34"
+  }
+}
