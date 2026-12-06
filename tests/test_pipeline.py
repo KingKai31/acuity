@@ -139,8 +139,11 @@ def test_cli_exit_codes(tmp_path: Path, capsys: pytest.CaptureFixture[str]) -> N
     assert main([*base, "--out", str(tmp_path / "k"), "--knobs", '{"size_px":1}']) == 2
     assert main([*base, "--out", str(tmp_path / "k"), "--knobs", "nope"]) == 2
     assert main(["verify", str(tmp_path / "missing")]) == 2
-    for stub in ("eval", "staircase", "report"):
-        assert main([stub, "--anything", "x"]) == 2
+    assert main(["report", "--results", str(tmp_path / "missing")]) == 2
+    for command in ("eval", "staircase"):
+        with pytest.raises(SystemExit) as missing_args:
+            main([command])
+        assert missing_args.value.code == 2
     with pytest.raises(SystemExit) as exit_info:
         main([])
     assert exit_info.value.code == 2

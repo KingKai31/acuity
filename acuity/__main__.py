@@ -5,9 +5,11 @@ from __future__ import annotations
 import argparse
 import json
 import logging
+import math
 import sys
 from collections.abc import Sequence
 from pathlib import Path
+from typing import Any
 
 from acuity.core.errors import AcuityError, UsageError, ValidationError
 from acuity.core.generate import generate_run
@@ -98,6 +100,7 @@ def _eval(args: argparse.Namespace) -> int:
 
 def _staircase(args: argparse.Namespace) -> int:
     from acuity.eval.client import GeminiClient
+    from acuity.eval.errors import LegibilityCeilingReached
     from acuity.eval.staircase_bridge import make_trial_fn
     from acuity.psychophysics.staircase import StaircaseConfig, run_staircase
     from acuity.psychophysics.units import from_u, u_bounds
@@ -119,27 +122,50 @@ def _staircase(args: argparse.Namespace) -> int:
     responses = args.out / f"responses_{stem}.jsonl"
     responses.parent.mkdir(parents=True, exist_ok=True)
     responses.unlink(missing_ok=True)  # cache makes a rerun free; the log is rebuilt
-    trial = make_trial_fn(
+    inner = make_trial_fn(
         args.family, args.knob, Knobs(), args.seed, client, args.mode, responses_path=responses
     )
-    result = run_staircase(config, trial)
-    summary = {
+    seen_values: list[float] = []
+    seen_correct: list[bool] = []
+
+    def trial(value: float, i: int) -> bool:
+        ok = inner(value, i)
+        seen_values.append(value)
+        seen_correct.append(ok)
+        return ok
+
+    summary: dict[str, Any] = {
         "family": args.family,
         "knob": args.knob,
         "model_id": args.model,
         "seed": args.seed,
-        "n_trials": len(result.values),
-        "n_reversals": len(result.reversal_indices),
-        "estimate_value": result.estimate_value,
-        "floor_hit": result.floor_hit,
-        "ceiling_hit": result.ceiling_hit,
-        "stopped_reason": result.stopped_reason,
-        "values": list(result.values),
-        "correct": list(result.correct),
     }
+    try:
+        result = run_staircase(config, trial)
+        summary |= {
+            "n_reversals": len(result.reversal_indices),
+            "estimate_value": None if math.isnan(result.estimate_value) else result.estimate_value,
+            "floor_hit": result.floor_hit,
+            "ceiling_hit": result.ceiling_hit,
+            "stopped_reason": result.stopped_reason,
+            "values": list(result.values),
+            "correct": list(result.correct),
+        }
+    except LegibilityCeilingReached as exc:
+        # Gates reject scenes beyond this value: record the partial run, no threshold.
+        summary |= {
+            "n_reversals": 0,
+            "estimate_value": None,
+            "floor_hit": False,
+            "ceiling_hit": True,
+            "stopped_reason": f"legibility_ceiling at {exc.value:.4g}",
+            "values": seen_values,
+            "correct": seen_correct,
+        }
+    summary["n_trials"] = len(summary["values"])
     out = args.out / f"staircase_{stem}.json"
     out.write_bytes(dumps_json(summary))
-    print(f"estimate={result.estimate_value:.4g} trials={len(result.values)} -> {out}")
+    print(f"{summary['stopped_reason']} trials={summary['n_trials']} -> {out}")
     return 0
 
 

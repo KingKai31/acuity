@@ -1,0 +1,24 @@
+{
+  "ceiling_hit": true,
+  "correct": [
+    true,
+    true,
+    true,
+    true
+  ],
+  "estimate_value": null,
+  "family": "board",
+  "floor_hit": false,
+  "knob": "blur_sigma",
+  "model_id": "gemini-3.5-flash-lite",
+  "n_reversals": 0,
+  "n_trials": 4,
+  "seed": 2026,
+  "stopped_reason": "legibility_ceiling at 3.9",
+  "values": [
+    1.5,
+    1.5,
+    2.7,
+    2.7
+  ]
+}

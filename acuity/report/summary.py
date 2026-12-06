@@ -48,10 +48,11 @@ def build_report(results: Path) -> str:
         ]
         for path in stairs:
             d = json.loads(path.read_text(encoding="utf-8"))
+            est = "n/a" if d["estimate_value"] is None else _fmt(d["estimate_value"])
             lines.append(
                 f"| {path.relative_to(results).as_posix()} | {d['family']} | {d['knob']} "
                 f"| {d['model_id']} | {d['n_trials']} | {d['n_reversals']} "
-                f"| {_fmt(d['estimate_value'])} | {d['floor_hit']} | {d['ceiling_hit']} |"
+                f"| {est} | {d['floor_hit']} | {d['ceiling_hit']} ({d['stopped_reason']}) |"
             )
         lines.append("")
     if not summaries and not stairs:

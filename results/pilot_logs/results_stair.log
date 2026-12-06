@@ -1,0 +1,13 @@
+== lcd7 blur_sigma
+legibility_ceiling at 3.9 trials=4 -> results\staircase\staircase_lcd7_blur_sigma_gemini-3.5-flash-lite.json
+== lcd7 size_px
+legibility_ceiling at 7.602 trials=37 -> results\staircase\staircase_lcd7_size_px_gemini-3.5-flash-lite.json
+== lcd7 contrast
+max_trials trials=80 -> results\staircase\staircase_lcd7_contrast_gemini-3.5-flash-lite.json
+== board blur_sigma
+legibility_ceiling at 3.9 trials=4 -> results\staircase\staircase_board_blur_sigma_gemini-3.5-flash-lite.json
+== board size_px
+runtime error: ValueError: Out of range float values are not JSON compliant: nan
+== board contrast
+runtime error: ValueError: Out of range float values are not JSON compliant: nan
+ALLDONE
