@@ -1,0 +1,56 @@
+{
+  "aliases": [],
+  "answer": "06:22",
+  "answer_type": "time",
+  "family": "board",
+  "family_version": "1.0",
+  "gates": {
+    "decoded_answer": "06:22",
+    "margin": 0.05033714450975646,
+    "passed": true
+  },
+  "image": "image.png",
+  "image_sha256": "aff6ccb3437f5123b93399ba1f3154ff109cbd59863662a669c1684f5e5c6bbd",
+  "knobs": {
+    "blur_sigma": 0.0,
+    "contrast": 1.0,
+    "size_px": 10.0,
+    "tilt_deg": 0.0
+  },
+  "question": "At what time does the service to CALDERWYN depart? Answer as HH:MM.",
+  "scene_id": "board-7002-000002",
+  "schema_version": "1.0",
+  "seed": 3825122719,
+  "skill": "lookup_time",
+  "task_id": "board-7002-000002-q0",
+  "uses": [
+    "r1/dest",
+    "r1/time"
+  ],
+  "values": {
+    "r0/dest": "SILVER NOOK",
+    "r0/plat": "1",
+    "r0/status": "CANCELLED",
+    "r0/time": "06:00",
+    "r1/dest": "CALDERWYN",
+    "r1/plat": "8",
+    "r1/status": "ON TIME",
+    "r1/time": "06:22",
+    "r2/dest": "WYRMSFORD",
+    "r2/plat": "8",
+    "r2/status": "ON TIME",
+    "r2/time": "06:24",
+    "r3/dest": "NETTLECOMBE",
+    "r3/plat": "5",
+    "r3/status": "CANCELLED",
+    "r3/time": "07:01",
+    "r4/dest": "XANTHEHOLLOW",
+    "r4/plat": "6",
+    "r4/status": "CANCELLED",
+    "r4/time": "08:10",
+    "r5/dest": "XANTHEHOLLOW",
+    "r5/plat": "10",
+    "r5/status": "CANCELLED",
+    "r5/time": "08:17"
+  }
+}

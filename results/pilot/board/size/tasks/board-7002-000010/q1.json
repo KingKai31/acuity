@@ -1,0 +1,56 @@
+{
+  "aliases": [],
+  "answer": "11",
+  "answer_type": "number",
+  "family": "board",
+  "family_version": "1.0",
+  "gates": {
+    "decoded_answer": "11",
+    "margin": 0.17299064681753973,
+    "passed": true
+  },
+  "image": "image.png",
+  "image_sha256": "71fba8b5eebfd2c27b3c538b7f6d8718068094c044c06b50233b842fc965e41d",
+  "knobs": {
+    "blur_sigma": 0.0,
+    "contrast": 1.0,
+    "size_px": 32.0,
+    "tilt_deg": 0.0
+  },
+  "question": "From which platform does the service to KESTRELMERE depart? Answer with the number only.",
+  "scene_id": "board-7002-000010",
+  "schema_version": "1.0",
+  "seed": 247377306,
+  "skill": "lookup_platform",
+  "task_id": "board-7002-000010-q1",
+  "uses": [
+    "r3/dest",
+    "r3/plat"
+  ],
+  "values": {
+    "r0/dest": "LANTERNBY",
+    "r0/plat": "3",
+    "r0/status": "ON TIME",
+    "r0/time": "18:59",
+    "r1/dest": "QUIET MARSH",
+    "r1/plat": "3",
+    "r1/status": "CANCELLED",
+    "r1/time": "20:26",
+    "r2/dest": "COPPER VALE",
+    "r2/plat": "10",
+    "r2/status": "ON TIME",
+    "r2/time": "20:35",
+    "r3/dest": "KESTRELMERE",
+    "r3/plat": "11",
+    "r3/status": "CANCELLED",
+    "r3/time": "20:44",
+    "r4/dest": "COPPER VALE",
+    "r4/plat": "1",
+    "r4/status": "CANCELLED",
+    "r4/time": "20:56",
+    "r5/dest": "ZEPHYRMOUTH",
+    "r5/plat": "5",
+    "r5/status": "CANCELLED",
+    "r5/time": "21:10"
+  }
+}

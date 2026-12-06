@@ -1,0 +1,58 @@
+{
+  "aliases": [],
+  "answer": "10:21",
+  "answer_type": "time",
+  "family": "board",
+  "family_version": "1.0",
+  "gates": {
+    "decoded_answer": "10:21",
+    "margin": 0.03864211407651208,
+    "passed": true
+  },
+  "image": "image.png",
+  "image_sha256": "73686eae0a5999e69fe1c03efa6a9f21b75d178cfae660116e957c3ec7556339",
+  "knobs": {
+    "blur_sigma": 0.0,
+    "contrast": 1.0,
+    "size_px": 32.0,
+    "tilt_deg": 0.0
+  },
+  "question": "What is the earliest departure time to SILVER NOOK? Answer as HH:MM.",
+  "scene_id": "board-7002-000004",
+  "schema_version": "1.0",
+  "seed": 558774077,
+  "skill": "earliest_to",
+  "task_id": "board-7002-000004-q2",
+  "uses": [
+    "r2/dest",
+    "r2/time",
+    "r3/dest",
+    "r3/time"
+  ],
+  "values": {
+    "r0/dest": "LANTERNBY",
+    "r0/plat": "9",
+    "r0/status": "DELAYED",
+    "r0/time": "09:55",
+    "r1/dest": "CALDERWYN",
+    "r1/plat": "10",
+    "r1/status": "CANCELLED",
+    "r1/time": "10:17",
+    "r2/dest": "SILVER NOOK",
+    "r2/plat": "8",
+    "r2/status": "ON TIME",
+    "r2/time": "10:21",
+    "r3/dest": "SILVER NOOK",
+    "r3/plat": "7",
+    "r3/status": "CANCELLED",
+    "r3/time": "10:25",
+    "r4/dest": "ZEPHYRMOUTH",
+    "r4/plat": "4",
+    "r4/status": "ON TIME",
+    "r4/time": "11:29",
+    "r5/dest": "OAKEN DRIFT",
+    "r5/plat": "3",
+    "r5/status": "ON TIME",
+    "r5/time": "12:41"
+  }
+}

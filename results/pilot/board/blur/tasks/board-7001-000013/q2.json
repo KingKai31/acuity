@@ -1,0 +1,58 @@
+{
+  "aliases": [],
+  "answer": "18:59",
+  "answer_type": "time",
+  "family": "board",
+  "family_version": "1.0",
+  "gates": {
+    "decoded_answer": "18:59",
+    "margin": 0.06007355955205773,
+    "passed": true
+  },
+  "image": "image.png",
+  "image_sha256": "45c3ad8620d4f837d98b09eb44606ffb81689084b69ca8a566c8ea6e77414738",
+  "knobs": {
+    "blur_sigma": 1.0,
+    "contrast": 1.0,
+    "size_px": 32.0,
+    "tilt_deg": 0.0
+  },
+  "question": "What is the earliest departure time to LANTERNBY? Answer as HH:MM.",
+  "scene_id": "board-7001-000013",
+  "schema_version": "1.0",
+  "seed": 976428893,
+  "skill": "earliest_to",
+  "task_id": "board-7001-000013-q2",
+  "uses": [
+    "r3/dest",
+    "r3/time",
+    "r4/dest",
+    "r4/time"
+  ],
+  "values": {
+    "r0/dest": "THISTLEVANE",
+    "r0/plat": "10",
+    "r0/status": "DELAYED",
+    "r0/time": "17:53",
+    "r1/dest": "FENNOWICK",
+    "r1/plat": "1",
+    "r1/status": "CANCELLED",
+    "r1/time": "18:08",
+    "r2/dest": "EMBER REACH",
+    "r2/plat": "7",
+    "r2/status": "CANCELLED",
+    "r2/time": "18:38",
+    "r3/dest": "LANTERNBY",
+    "r3/plat": "9",
+    "r3/status": "ON TIME",
+    "r3/time": "18:59",
+    "r4/dest": "LANTERNBY",
+    "r4/plat": "1",
+    "r4/status": "DELAYED",
+    "r4/time": "19:34",
+    "r5/dest": "YARROWGLEN",
+    "r5/plat": "6",
+    "r5/status": "CANCELLED",
+    "r5/time": "20:18"
+  }
+}

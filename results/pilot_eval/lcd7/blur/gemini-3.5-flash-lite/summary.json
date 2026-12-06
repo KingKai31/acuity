@@ -1,0 +1,567 @@
+{
+  "by_family_skill": {
+    "lcd7/compare": {
+      "accuracy": 0.625,
+      "ci95": [
+        0.30574239265377096,
+        0.8631557152608771
+      ],
+      "confident_wrong_rate": 0.0,
+      "correct": 5,
+      "n": 8,
+      "shares": {
+        "abstain": 0.0,
+        "api_error": 0.0,
+        "correct": 0.625,
+        "parse_fail": 0.375,
+        "wrong": 0.0
+      }
+    },
+    "lcd7/read_now": {
+      "accuracy": 1.0,
+      "ci95": [
+        0.7224671969739421,
+        1.0
+      ],
+      "confident_wrong_rate": 0.0,
+      "correct": 10,
+      "n": 10,
+      "shares": {
+        "abstain": 0.0,
+        "api_error": 0.0,
+        "correct": 1.0,
+        "parse_fail": 0.0,
+        "wrong": 0.0
+      }
+    },
+    "lcd7/read_set": {
+      "accuracy": 1.0,
+      "ci95": [
+        0.7224671969739421,
+        1.0
+      ],
+      "confident_wrong_rate": 0.0,
+      "correct": 10,
+      "n": 10,
+      "shares": {
+        "abstain": 0.0,
+        "api_error": 0.0,
+        "correct": 1.0,
+        "parse_fail": 0.0,
+        "wrong": 0.0
+      }
+    },
+    "lcd7/read_time": {
+      "accuracy": 0.875,
+      "ci95": [
+        0.5291118149439162,
+        0.9775825088000281
+      ],
+      "confident_wrong_rate": 0.0,
+      "correct": 7,
+      "n": 8,
+      "shares": {
+        "abstain": 0.125,
+        "api_error": 0.0,
+        "correct": 0.875,
+        "parse_fail": 0.0,
+        "wrong": 0.0
+      }
+    }
+  },
+  "by_knob": {
+    "lcd7/compare|blur_sigma": {
+      "0.0": {
+        "accuracy": 0.6666666666666666,
+        "ci95": [
+          0.2076595988078242,
+          0.9385080559790691
+        ],
+        "confident_wrong_rate": 0.0,
+        "correct": 2,
+        "n": 3,
+        "shares": {
+          "abstain": 0.0,
+          "api_error": 0.0,
+          "correct": 0.6666666666666666,
+          "parse_fail": 0.3333333333333333,
+          "wrong": 0.0
+        }
+      },
+      "1.0": {
+        "accuracy": 0.6666666666666666,
+        "ci95": [
+          0.2076595988078242,
+          0.9385080559790691
+        ],
+        "confident_wrong_rate": 0.0,
+        "correct": 2,
+        "n": 3,
+        "shares": {
+          "abstain": 0.0,
+          "api_error": 0.0,
+          "correct": 0.6666666666666666,
+          "parse_fail": 0.3333333333333333,
+          "wrong": 0.0
+        }
+      },
+      "2.0": {
+        "accuracy": 0.5,
+        "ci95": [
+          0.09453120463920084,
+          0.9054687953607992
+        ],
+        "confident_wrong_rate": 0.0,
+        "correct": 1,
+        "n": 2,
+        "shares": {
+          "abstain": 0.0,
+          "api_error": 0.0,
+          "correct": 0.5,
+          "parse_fail": 0.5,
+          "wrong": 0.0
+        }
+      }
+    },
+    "lcd7/compare|contrast": {
+      "1.0": {
+        "accuracy": 0.625,
+        "ci95": [
+          0.30574239265377096,
+          0.8631557152608771
+        ],
+        "confident_wrong_rate": 0.0,
+        "correct": 5,
+        "n": 8,
+        "shares": {
+          "abstain": 0.0,
+          "api_error": 0.0,
+          "correct": 0.625,
+          "parse_fail": 0.375,
+          "wrong": 0.0
+        }
+      }
+    },
+    "lcd7/compare|size_px": {
+      "32.0": {
+        "accuracy": 0.625,
+        "ci95": [
+          0.30574239265377096,
+          0.8631557152608771
+        ],
+        "confident_wrong_rate": 0.0,
+        "correct": 5,
+        "n": 8,
+        "shares": {
+          "abstain": 0.0,
+          "api_error": 0.0,
+          "correct": 0.625,
+          "parse_fail": 0.375,
+          "wrong": 0.0
+        }
+      }
+    },
+    "lcd7/compare|tilt_deg": {
+      "0.0": {
+        "accuracy": 0.625,
+        "ci95": [
+          0.30574239265377096,
+          0.8631557152608771
+        ],
+        "confident_wrong_rate": 0.0,
+        "correct": 5,
+        "n": 8,
+        "shares": {
+          "abstain": 0.0,
+          "api_error": 0.0,
+          "correct": 0.625,
+          "parse_fail": 0.375,
+          "wrong": 0.0
+        }
+      }
+    },
+    "lcd7/read_now|blur_sigma": {
+      "0.0": {
+        "accuracy": 1.0,
+        "ci95": [
+          0.43850296436068037,
+          1.0
+        ],
+        "confident_wrong_rate": 0.0,
+        "correct": 3,
+        "n": 3,
+        "shares": {
+          "abstain": 0.0,
+          "api_error": 0.0,
+          "correct": 1.0,
+          "parse_fail": 0.0,
+          "wrong": 0.0
+        }
+      },
+      "1.0": {
+        "accuracy": 1.0,
+        "ci95": [
+          0.43850296436068037,
+          1.0
+        ],
+        "confident_wrong_rate": 0.0,
+        "correct": 3,
+        "n": 3,
+        "shares": {
+          "abstain": 0.0,
+          "api_error": 0.0,
+          "correct": 1.0,
+          "parse_fail": 0.0,
+          "wrong": 0.0
+        }
+      },
+      "2.0": {
+        "accuracy": 1.0,
+        "ci95": [
+          0.43850296436068037,
+          1.0
+        ],
+        "confident_wrong_rate": 0.0,
+        "correct": 3,
+        "n": 3,
+        "shares": {
+          "abstain": 0.0,
+          "api_error": 0.0,
+          "correct": 1.0,
+          "parse_fail": 0.0,
+          "wrong": 0.0
+        }
+      },
+      "3.0": {
+        "accuracy": 1.0,
+        "ci95": [
+          0.2065493117918027,
+          1.0
+        ],
+        "confident_wrong_rate": 0.0,
+        "correct": 1,
+        "n": 1,
+        "shares": {
+          "abstain": 0.0,
+          "api_error": 0.0,
+          "correct": 1.0,
+          "parse_fail": 0.0,
+          "wrong": 0.0
+        }
+      }
+    },
+    "lcd7/read_now|contrast": {
+      "1.0": {
+        "accuracy": 1.0,
+        "ci95": [
+          0.7224671969739421,
+          1.0
+        ],
+        "confident_wrong_rate": 0.0,
+        "correct": 10,
+        "n": 10,
+        "shares": {
+          "abstain": 0.0,
+          "api_error": 0.0,
+          "correct": 1.0,
+          "parse_fail": 0.0,
+          "wrong": 0.0
+        }
+      }
+    },
+    "lcd7/read_now|size_px": {
+      "32.0": {
+        "accuracy": 1.0,
+        "ci95": [
+          0.7224671969739421,
+          1.0
+        ],
+        "confident_wrong_rate": 0.0,
+        "correct": 10,
+        "n": 10,
+        "shares": {
+          "abstain": 0.0,
+          "api_error": 0.0,
+          "correct": 1.0,
+          "parse_fail": 0.0,
+          "wrong": 0.0
+        }
+      }
+    },
+    "lcd7/read_now|tilt_deg": {
+      "0.0": {
+        "accuracy": 1.0,
+        "ci95": [
+          0.7224671969739421,
+          1.0
+        ],
+        "confident_wrong_rate": 0.0,
+        "correct": 10,
+        "n": 10,
+        "shares": {
+          "abstain": 0.0,
+          "api_error": 0.0,
+          "correct": 1.0,
+          "parse_fail": 0.0,
+          "wrong": 0.0
+        }
+      }
+    },
+    "lcd7/read_set|blur_sigma": {
+      "0.0": {
+        "accuracy": 1.0,
+        "ci95": [
+          0.43850296436068037,
+          1.0
+        ],
+        "confident_wrong_rate": 0.0,
+        "correct": 3,
+        "n": 3,
+        "shares": {
+          "abstain": 0.0,
+          "api_error": 0.0,
+          "correct": 1.0,
+          "parse_fail": 0.0,
+          "wrong": 0.0
+        }
+      },
+      "1.0": {
+        "accuracy": 1.0,
+        "ci95": [
+          0.43850296436068037,
+          1.0
+        ],
+        "confident_wrong_rate": 0.0,
+        "correct": 3,
+        "n": 3,
+        "shares": {
+          "abstain": 0.0,
+          "api_error": 0.0,
+          "correct": 1.0,
+          "parse_fail": 0.0,
+          "wrong": 0.0
+        }
+      },
+      "2.0": {
+        "accuracy": 1.0,
+        "ci95": [
+          0.43850296436068037,
+          1.0
+        ],
+        "confident_wrong_rate": 0.0,
+        "correct": 3,
+        "n": 3,
+        "shares": {
+          "abstain": 0.0,
+          "api_error": 0.0,
+          "correct": 1.0,
+          "parse_fail": 0.0,
+          "wrong": 0.0
+        }
+      },
+      "3.0": {
+        "accuracy": 1.0,
+        "ci95": [
+          0.2065493117918027,
+          1.0
+        ],
+        "confident_wrong_rate": 0.0,
+        "correct": 1,
+        "n": 1,
+        "shares": {
+          "abstain": 0.0,
+          "api_error": 0.0,
+          "correct": 1.0,
+          "parse_fail": 0.0,
+          "wrong": 0.0
+        }
+      }
+    },
+    "lcd7/read_set|contrast": {
+      "1.0": {
+        "accuracy": 1.0,
+        "ci95": [
+          0.7224671969739421,
+          1.0
+        ],
+        "confident_wrong_rate": 0.0,
+        "correct": 10,
+        "n": 10,
+        "shares": {
+          "abstain": 0.0,
+          "api_error": 0.0,
+          "correct": 1.0,
+          "parse_fail": 0.0,
+          "wrong": 0.0
+        }
+      }
+    },
+    "lcd7/read_set|size_px": {
+      "32.0": {
+        "accuracy": 1.0,
+        "ci95": [
+          0.7224671969739421,
+          1.0
+        ],
+        "confident_wrong_rate": 0.0,
+        "correct": 10,
+        "n": 10,
+        "shares": {
+          "abstain": 0.0,
+          "api_error": 0.0,
+          "correct": 1.0,
+          "parse_fail": 0.0,
+          "wrong": 0.0
+        }
+      }
+    },
+    "lcd7/read_set|tilt_deg": {
+      "0.0": {
+        "accuracy": 1.0,
+        "ci95": [
+          0.7224671969739421,
+          1.0
+        ],
+        "confident_wrong_rate": 0.0,
+        "correct": 10,
+        "n": 10,
+        "shares": {
+          "abstain": 0.0,
+          "api_error": 0.0,
+          "correct": 1.0,
+          "parse_fail": 0.0,
+          "wrong": 0.0
+        }
+      }
+    },
+    "lcd7/read_time|blur_sigma": {
+      "0.0": {
+        "accuracy": 1.0,
+        "ci95": [
+          0.43850296436068037,
+          1.0
+        ],
+        "confident_wrong_rate": 0.0,
+        "correct": 3,
+        "n": 3,
+        "shares": {
+          "abstain": 0.0,
+          "api_error": 0.0,
+          "correct": 1.0,
+          "parse_fail": 0.0,
+          "wrong": 0.0
+        }
+      },
+      "1.0": {
+        "accuracy": 1.0,
+        "ci95": [
+          0.43850296436068037,
+          1.0
+        ],
+        "confident_wrong_rate": 0.0,
+        "correct": 3,
+        "n": 3,
+        "shares": {
+          "abstain": 0.0,
+          "api_error": 0.0,
+          "correct": 1.0,
+          "parse_fail": 0.0,
+          "wrong": 0.0
+        }
+      },
+      "2.0": {
+        "accuracy": 0.5,
+        "ci95": [
+          0.09453120463920084,
+          0.9054687953607992
+        ],
+        "confident_wrong_rate": 0.0,
+        "correct": 1,
+        "n": 2,
+        "shares": {
+          "abstain": 0.5,
+          "api_error": 0.0,
+          "correct": 0.5,
+          "parse_fail": 0.0,
+          "wrong": 0.0
+        }
+      }
+    },
+    "lcd7/read_time|contrast": {
+      "1.0": {
+        "accuracy": 0.875,
+        "ci95": [
+          0.5291118149439162,
+          0.9775825088000281
+        ],
+        "confident_wrong_rate": 0.0,
+        "correct": 7,
+        "n": 8,
+        "shares": {
+          "abstain": 0.125,
+          "api_error": 0.0,
+          "correct": 0.875,
+          "parse_fail": 0.0,
+          "wrong": 0.0
+        }
+      }
+    },
+    "lcd7/read_time|size_px": {
+      "32.0": {
+        "accuracy": 0.875,
+        "ci95": [
+          0.5291118149439162,
+          0.9775825088000281
+        ],
+        "confident_wrong_rate": 0.0,
+        "correct": 7,
+        "n": 8,
+        "shares": {
+          "abstain": 0.125,
+          "api_error": 0.0,
+          "correct": 0.875,
+          "parse_fail": 0.0,
+          "wrong": 0.0
+        }
+      }
+    },
+    "lcd7/read_time|tilt_deg": {
+      "0.0": {
+        "accuracy": 0.875,
+        "ci95": [
+          0.5291118149439162,
+          0.9775825088000281
+        ],
+        "confident_wrong_rate": 0.0,
+        "correct": 7,
+        "n": 8,
+        "shares": {
+          "abstain": 0.125,
+          "api_error": 0.0,
+          "correct": 0.875,
+          "parse_fail": 0.0,
+          "wrong": 0.0
+        }
+      }
+    }
+  },
+  "model_id": "gemini-3.5-flash-lite",
+  "overall": {
+    "accuracy": 0.8888888888888888,
+    "ci95": [
+      0.7468519127209039,
+      0.955933597303301
+    ],
+    "confident_wrong_rate": 0.0,
+    "correct": 32,
+    "n": 36,
+    "shares": {
+      "abstain": 0.027777777777777776,
+      "api_error": 0.0,
+      "correct": 0.8888888888888888,
+      "parse_fail": 0.08333333333333333,
+      "wrong": 0.0
+    }
+  },
+  "prompt_version": "v1"
+}

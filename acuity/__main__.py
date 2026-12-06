@@ -11,12 +11,13 @@ from pathlib import Path
 
 from acuity.core.errors import AcuityError, UsageError, ValidationError
 from acuity.core.generate import generate_run
+from acuity.core.io import dumps_json
 from acuity.core.selftest import run_selftest
 from acuity.core.store import verify_run
 from acuity.core.types import KNOB_NAMES, Knobs
+from acuity.eval.cache import MODES
+from acuity.report.summary import build_report
 from acuity.verify.mutation import run_mutation
-
-STUBS = ("eval", "staircase", "report")
 
 
 def _parser() -> argparse.ArgumentParser:
@@ -32,8 +33,25 @@ def _parser() -> argparse.ArgumentParser:
     for name in ("verify", "mutate"):
         sub.add_parser(name).add_argument("run_dir", type=Path)
     sub.add_parser("selftest")
-    for name in STUBS:
-        sub.add_parser(name)
+    ev = sub.add_parser("eval")
+    ev.add_argument("run_dir", type=Path)
+    ev.add_argument("--model", required=True)
+    ev.add_argument("--mode", default="live", choices=MODES)
+    ev.add_argument("--out", type=Path)
+    ev.add_argument("--limit", type=int)
+    ev.add_argument("--min-interval", type=float, default=6.0)
+    st = sub.add_parser("staircase")
+    st.add_argument("--family", required=True)
+    st.add_argument("--knob", required=True)
+    st.add_argument("--model", required=True)
+    st.add_argument("--mode", default="live", choices=MODES)
+    st.add_argument("--seed", type=int, default=2026)
+    st.add_argument("--min-interval", type=float, default=6.0)
+    st.add_argument("--max-trials", type=int, default=80)
+    st.add_argument("--min-trials", type=int, default=60)
+    st.add_argument("--out", type=Path, default=Path("results") / "staircase")
+    rep = sub.add_parser("report")
+    rep.add_argument("--results", type=Path, default=Path("results"))
     return parser
 
 
@@ -62,6 +80,69 @@ def _parse_grid(items: list[str] | None) -> dict[str, list[float]] | None:
     return grid or None
 
 
+def _eval(args: argparse.Namespace) -> int:
+    from acuity.eval.client import GeminiClient
+    from acuity.eval.runner import evaluate_run
+
+    rows = evaluate_run(
+        args.run_dir,
+        GeminiClient(args.model, min_interval_s=args.min_interval),
+        args.mode,
+        args.out,
+        limit=args.limit,
+    )
+    correct = sum(r["class"] == "correct" for r in rows)
+    print(f"evaluated={len(rows)} correct={correct}")
+    return 0
+
+
+def _staircase(args: argparse.Namespace) -> int:
+    from acuity.eval.client import GeminiClient
+    from acuity.eval.staircase_bridge import make_trial_fn
+    from acuity.psychophysics.staircase import StaircaseConfig, run_staircase
+    from acuity.psychophysics.units import from_u, u_bounds
+
+    if args.knob not in KNOB_NAMES:
+        raise UsageError(f"unknown knob {args.knob!r}")
+    easiest, hardest = u_bounds(args.knob)
+    span = hardest - easiest
+    config = StaircaseConfig(
+        knob=args.knob,
+        start_value=from_u(args.knob, easiest + 0.25 * span),
+        initial_step_u=0.2 * span,
+        min_step_u=0.04 * span,
+        min_trials=args.min_trials,
+        max_trials=args.max_trials,
+    )
+    client = GeminiClient(args.model, min_interval_s=args.min_interval)
+    stem = f"{args.family}_{args.knob}_{args.model}"
+    responses = args.out / f"responses_{stem}.jsonl"
+    responses.parent.mkdir(parents=True, exist_ok=True)
+    responses.unlink(missing_ok=True)  # cache makes a rerun free; the log is rebuilt
+    trial = make_trial_fn(
+        args.family, args.knob, Knobs(), args.seed, client, args.mode, responses_path=responses
+    )
+    result = run_staircase(config, trial)
+    summary = {
+        "family": args.family,
+        "knob": args.knob,
+        "model_id": args.model,
+        "seed": args.seed,
+        "n_trials": len(result.values),
+        "n_reversals": len(result.reversal_indices),
+        "estimate_value": result.estimate_value,
+        "floor_hit": result.floor_hit,
+        "ceiling_hit": result.ceiling_hit,
+        "stopped_reason": result.stopped_reason,
+        "values": list(result.values),
+        "correct": list(result.correct),
+    }
+    out = args.out / f"staircase_{stem}.json"
+    out.write_bytes(dumps_json(summary))
+    print(f"estimate={result.estimate_value:.4g} trials={len(result.values)} -> {out}")
+    return 0
+
+
 def _run(args: argparse.Namespace) -> int:
     if args.command == "generate":
         result = generate_run(
@@ -83,6 +164,13 @@ def _run(args: argparse.Namespace) -> int:
         for kind, stats in report.kinds.items():
             print(f"{kind}: {stats.killed}/{stats.total} killed")
         return 0 if report.all_killed else 1
+    if args.command == "eval":
+        return _eval(args)
+    if args.command == "staircase":
+        return _staircase(args)
+    if args.command == "report":
+        print(build_report(args.results), end="")
+        return 0
     messages, reason = run_selftest()
     for message in messages:
         print(message)
@@ -93,9 +181,6 @@ def _run(args: argparse.Namespace) -> int:
 def main(argv: Sequence[str] | None = None) -> int:
     logging.basicConfig(level=logging.WARNING, format="%(levelname)s %(name)s: %(message)s")
     args, extra = _parser().parse_known_args(argv)
-    if args.command in STUBS:
-        print(f"{args.command}: not implemented", file=sys.stderr)
-        return 2
     if extra:
         print(f"error: unrecognized arguments: {' '.join(extra)}", file=sys.stderr)
         return 2

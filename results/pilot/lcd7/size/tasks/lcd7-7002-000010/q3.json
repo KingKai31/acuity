@@ -1,0 +1,35 @@
+{
+  "aliases": [],
+  "answer": "yes",
+  "answer_type": "yesno",
+  "family": "lcd7",
+  "family_version": "1.0",
+  "gates": {
+    "decoded_answer": "yes",
+    "margin": 0.49415083052604686,
+    "passed": true
+  },
+  "image": "image.png",
+  "image_sha256": "87496491f5bc43cb91d575d9e82c346785aea1169ddaa43ede460fbf8a5dd406",
+  "knobs": {
+    "blur_sigma": 0.0,
+    "contrast": 1.0,
+    "size_px": 32.0,
+    "tilt_deg": 0.0
+  },
+  "question": "Is the NOW temperature higher than the SET temperature? Answer yes or no.",
+  "scene_id": "lcd7-7002-000010",
+  "schema_version": "1.0",
+  "seed": 2884890942,
+  "skill": "compare",
+  "task_id": "lcd7-7002-000010-q3",
+  "uses": [
+    "now",
+    "set"
+  ],
+  "values": {
+    "now": "16.2",
+    "set": "11.0",
+    "time": "04:15"
+  }
+}

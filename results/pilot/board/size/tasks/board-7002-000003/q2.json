@@ -1,0 +1,58 @@
+{
+  "aliases": [],
+  "answer": "01:13",
+  "answer_type": "time",
+  "family": "board",
+  "family_version": "1.0",
+  "gates": {
+    "decoded_answer": "01:13",
+    "margin": 0.05339090067139929,
+    "passed": true
+  },
+  "image": "image.png",
+  "image_sha256": "30e4659513b060d4b9fa95b4f332410c3de7efe7e7d58c4d87088711cc065b5b",
+  "knobs": {
+    "blur_sigma": 0.0,
+    "contrast": 1.0,
+    "size_px": 16.0,
+    "tilt_deg": 0.0
+  },
+  "question": "What is the earliest departure time to JUNIPERGATE? Answer as HH:MM.",
+  "scene_id": "board-7002-000003",
+  "schema_version": "1.0",
+  "seed": 283133416,
+  "skill": "earliest_to",
+  "task_id": "board-7002-000003-q2",
+  "uses": [
+    "r1/dest",
+    "r1/time",
+    "r2/dest",
+    "r2/time"
+  ],
+  "values": {
+    "r0/dest": "MOSSVARRO",
+    "r0/plat": "12",
+    "r0/status": "CANCELLED",
+    "r0/time": "01:01",
+    "r1/dest": "JUNIPERGATE",
+    "r1/plat": "5",
+    "r1/status": "CANCELLED",
+    "r1/time": "01:13",
+    "r2/dest": "JUNIPERGATE",
+    "r2/plat": "8",
+    "r2/status": "DELAYED",
+    "r2/time": "01:28",
+    "r3/dest": "WYRMSFORD",
+    "r3/plat": "4",
+    "r3/status": "DELAYED",
+    "r3/time": "01:38",
+    "r4/dest": "YARROWGLEN",
+    "r4/plat": "7",
+    "r4/status": "DELAYED",
+    "r4/time": "02:37",
+    "r5/dest": "LARK SPINDLE",
+    "r5/plat": "11",
+    "r5/status": "DELAYED",
+    "r5/time": "03:13"
+  }
+}

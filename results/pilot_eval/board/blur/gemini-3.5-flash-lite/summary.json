@@ -1,0 +1,457 @@
+{
+  "by_family_skill": {
+    "board/earliest_to": {
+      "accuracy": 1.0,
+      "ci95": [
+        0.7575059904469021,
+        1.0
+      ],
+      "confident_wrong_rate": 0.0,
+      "correct": 12,
+      "n": 12,
+      "shares": {
+        "abstain": 0.0,
+        "api_error": 0.0,
+        "correct": 1.0,
+        "parse_fail": 0.0,
+        "wrong": 0.0
+      }
+    },
+    "board/lookup_platform": {
+      "accuracy": 1.0,
+      "ci95": [
+        0.7575059904469021,
+        1.0
+      ],
+      "confident_wrong_rate": 0.0,
+      "correct": 12,
+      "n": 12,
+      "shares": {
+        "abstain": 0.0,
+        "api_error": 0.0,
+        "correct": 1.0,
+        "parse_fail": 0.0,
+        "wrong": 0.0
+      }
+    },
+    "board/lookup_time": {
+      "accuracy": 1.0,
+      "ci95": [
+        0.7575059904469021,
+        1.0
+      ],
+      "confident_wrong_rate": 0.0,
+      "correct": 12,
+      "n": 12,
+      "shares": {
+        "abstain": 0.0,
+        "api_error": 0.0,
+        "correct": 1.0,
+        "parse_fail": 0.0,
+        "wrong": 0.0
+      }
+    }
+  },
+  "by_knob": {
+    "board/earliest_to|blur_sigma": {
+      "0.0": {
+        "accuracy": 1.0,
+        "ci95": [
+          0.5101091596030786,
+          1.0
+        ],
+        "confident_wrong_rate": 0.0,
+        "correct": 4,
+        "n": 4,
+        "shares": {
+          "abstain": 0.0,
+          "api_error": 0.0,
+          "correct": 1.0,
+          "parse_fail": 0.0,
+          "wrong": 0.0
+        }
+      },
+      "1.0": {
+        "accuracy": 1.0,
+        "ci95": [
+          0.5101091596030786,
+          1.0
+        ],
+        "confident_wrong_rate": 0.0,
+        "correct": 4,
+        "n": 4,
+        "shares": {
+          "abstain": 0.0,
+          "api_error": 0.0,
+          "correct": 1.0,
+          "parse_fail": 0.0,
+          "wrong": 0.0
+        }
+      },
+      "2.0": {
+        "accuracy": 1.0,
+        "ci95": [
+          0.43850296436068037,
+          1.0
+        ],
+        "confident_wrong_rate": 0.0,
+        "correct": 3,
+        "n": 3,
+        "shares": {
+          "abstain": 0.0,
+          "api_error": 0.0,
+          "correct": 1.0,
+          "parse_fail": 0.0,
+          "wrong": 0.0
+        }
+      },
+      "3.0": {
+        "accuracy": 1.0,
+        "ci95": [
+          0.2065493117918027,
+          1.0
+        ],
+        "confident_wrong_rate": 0.0,
+        "correct": 1,
+        "n": 1,
+        "shares": {
+          "abstain": 0.0,
+          "api_error": 0.0,
+          "correct": 1.0,
+          "parse_fail": 0.0,
+          "wrong": 0.0
+        }
+      }
+    },
+    "board/earliest_to|contrast": {
+      "1.0": {
+        "accuracy": 1.0,
+        "ci95": [
+          0.7575059904469021,
+          1.0
+        ],
+        "confident_wrong_rate": 0.0,
+        "correct": 12,
+        "n": 12,
+        "shares": {
+          "abstain": 0.0,
+          "api_error": 0.0,
+          "correct": 1.0,
+          "parse_fail": 0.0,
+          "wrong": 0.0
+        }
+      }
+    },
+    "board/earliest_to|size_px": {
+      "32.0": {
+        "accuracy": 1.0,
+        "ci95": [
+          0.7575059904469021,
+          1.0
+        ],
+        "confident_wrong_rate": 0.0,
+        "correct": 12,
+        "n": 12,
+        "shares": {
+          "abstain": 0.0,
+          "api_error": 0.0,
+          "correct": 1.0,
+          "parse_fail": 0.0,
+          "wrong": 0.0
+        }
+      }
+    },
+    "board/earliest_to|tilt_deg": {
+      "0.0": {
+        "accuracy": 1.0,
+        "ci95": [
+          0.7575059904469021,
+          1.0
+        ],
+        "confident_wrong_rate": 0.0,
+        "correct": 12,
+        "n": 12,
+        "shares": {
+          "abstain": 0.0,
+          "api_error": 0.0,
+          "correct": 1.0,
+          "parse_fail": 0.0,
+          "wrong": 0.0
+        }
+      }
+    },
+    "board/lookup_platform|blur_sigma": {
+      "0.0": {
+        "accuracy": 1.0,
+        "ci95": [
+          0.5101091596030786,
+          1.0
+        ],
+        "confident_wrong_rate": 0.0,
+        "correct": 4,
+        "n": 4,
+        "shares": {
+          "abstain": 0.0,
+          "api_error": 0.0,
+          "correct": 1.0,
+          "parse_fail": 0.0,
+          "wrong": 0.0
+        }
+      },
+      "1.0": {
+        "accuracy": 1.0,
+        "ci95": [
+          0.5101091596030786,
+          1.0
+        ],
+        "confident_wrong_rate": 0.0,
+        "correct": 4,
+        "n": 4,
+        "shares": {
+          "abstain": 0.0,
+          "api_error": 0.0,
+          "correct": 1.0,
+          "parse_fail": 0.0,
+          "wrong": 0.0
+        }
+      },
+      "2.0": {
+        "accuracy": 1.0,
+        "ci95": [
+          0.43850296436068037,
+          1.0
+        ],
+        "confident_wrong_rate": 0.0,
+        "correct": 3,
+        "n": 3,
+        "shares": {
+          "abstain": 0.0,
+          "api_error": 0.0,
+          "correct": 1.0,
+          "parse_fail": 0.0,
+          "wrong": 0.0
+        }
+      },
+      "3.0": {
+        "accuracy": 1.0,
+        "ci95": [
+          0.2065493117918027,
+          1.0
+        ],
+        "confident_wrong_rate": 0.0,
+        "correct": 1,
+        "n": 1,
+        "shares": {
+          "abstain": 0.0,
+          "api_error": 0.0,
+          "correct": 1.0,
+          "parse_fail": 0.0,
+          "wrong": 0.0
+        }
+      }
+    },
+    "board/lookup_platform|contrast": {
+      "1.0": {
+        "accuracy": 1.0,
+        "ci95": [
+          0.7575059904469021,
+          1.0
+        ],
+        "confident_wrong_rate": 0.0,
+        "correct": 12,
+        "n": 12,
+        "shares": {
+          "abstain": 0.0,
+          "api_error": 0.0,
+          "correct": 1.0,
+          "parse_fail": 0.0,
+          "wrong": 0.0
+        }
+      }
+    },
+    "board/lookup_platform|size_px": {
+      "32.0": {
+        "accuracy": 1.0,
+        "ci95": [
+          0.7575059904469021,
+          1.0
+        ],
+        "confident_wrong_rate": 0.0,
+        "correct": 12,
+        "n": 12,
+        "shares": {
+          "abstain": 0.0,
+          "api_error": 0.0,
+          "correct": 1.0,
+          "parse_fail": 0.0,
+          "wrong": 0.0
+        }
+      }
+    },
+    "board/lookup_platform|tilt_deg": {
+      "0.0": {
+        "accuracy": 1.0,
+        "ci95": [
+          0.7575059904469021,
+          1.0
+        ],
+        "confident_wrong_rate": 0.0,
+        "correct": 12,
+        "n": 12,
+        "shares": {
+          "abstain": 0.0,
+          "api_error": 0.0,
+          "correct": 1.0,
+          "parse_fail": 0.0,
+          "wrong": 0.0
+        }
+      }
+    },
+    "board/lookup_time|blur_sigma": {
+      "0.0": {
+        "accuracy": 1.0,
+        "ci95": [
+          0.5101091596030786,
+          1.0
+        ],
+        "confident_wrong_rate": 0.0,
+        "correct": 4,
+        "n": 4,
+        "shares": {
+          "abstain": 0.0,
+          "api_error": 0.0,
+          "correct": 1.0,
+          "parse_fail": 0.0,
+          "wrong": 0.0
+        }
+      },
+      "1.0": {
+        "accuracy": 1.0,
+        "ci95": [
+          0.5101091596030786,
+          1.0
+        ],
+        "confident_wrong_rate": 0.0,
+        "correct": 4,
+        "n": 4,
+        "shares": {
+          "abstain": 0.0,
+          "api_error": 0.0,
+          "correct": 1.0,
+          "parse_fail": 0.0,
+          "wrong": 0.0
+        }
+      },
+      "2.0": {
+        "accuracy": 1.0,
+        "ci95": [
+          0.43850296436068037,
+          1.0
+        ],
+        "confident_wrong_rate": 0.0,
+        "correct": 3,
+        "n": 3,
+        "shares": {
+          "abstain": 0.0,
+          "api_error": 0.0,
+          "correct": 1.0,
+          "parse_fail": 0.0,
+          "wrong": 0.0
+        }
+      },
+      "3.0": {
+        "accuracy": 1.0,
+        "ci95": [
+          0.2065493117918027,
+          1.0
+        ],
+        "confident_wrong_rate": 0.0,
+        "correct": 1,
+        "n": 1,
+        "shares": {
+          "abstain": 0.0,
+          "api_error": 0.0,
+          "correct": 1.0,
+          "parse_fail": 0.0,
+          "wrong": 0.0
+        }
+      }
+    },
+    "board/lookup_time|contrast": {
+      "1.0": {
+        "accuracy": 1.0,
+        "ci95": [
+          0.7575059904469021,
+          1.0
+        ],
+        "confident_wrong_rate": 0.0,
+        "correct": 12,
+        "n": 12,
+        "shares": {
+          "abstain": 0.0,
+          "api_error": 0.0,
+          "correct": 1.0,
+          "parse_fail": 0.0,
+          "wrong": 0.0
+        }
+      }
+    },
+    "board/lookup_time|size_px": {
+      "32.0": {
+        "accuracy": 1.0,
+        "ci95": [
+          0.7575059904469021,
+          1.0
+        ],
+        "confident_wrong_rate": 0.0,
+        "correct": 12,
+        "n": 12,
+        "shares": {
+          "abstain": 0.0,
+          "api_error": 0.0,
+          "correct": 1.0,
+          "parse_fail": 0.0,
+          "wrong": 0.0
+        }
+      }
+    },
+    "board/lookup_time|tilt_deg": {
+      "0.0": {
+        "accuracy": 1.0,
+        "ci95": [
+          0.7575059904469021,
+          1.0
+        ],
+        "confident_wrong_rate": 0.0,
+        "correct": 12,
+        "n": 12,
+        "shares": {
+          "abstain": 0.0,
+          "api_error": 0.0,
+          "correct": 1.0,
+          "parse_fail": 0.0,
+          "wrong": 0.0
+        }
+      }
+    }
+  },
+  "model_id": "gemini-3.5-flash-lite",
+  "overall": {
+    "accuracy": 1.0,
+    "ci95": [
+      0.9035813700311206,
+      1.0
+    ],
+    "confident_wrong_rate": 0.0,
+    "correct": 36,
+    "n": 36,
+    "shares": {
+      "abstain": 0.0,
+      "api_error": 0.0,
+      "correct": 1.0,
+      "parse_fail": 0.0,
+      "wrong": 0.0
+    }
+  },
+  "prompt_version": "v1"
+}

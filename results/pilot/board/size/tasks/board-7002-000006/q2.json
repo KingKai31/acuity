@@ -1,0 +1,58 @@
+{
+  "aliases": [],
+  "answer": "13:09",
+  "answer_type": "time",
+  "family": "board",
+  "family_version": "1.0",
+  "gates": {
+    "decoded_answer": "13:09",
+    "margin": 0.031589861292885435,
+    "passed": true
+  },
+  "image": "image.png",
+  "image_sha256": "770a197a23e2adb79e31c1c923d90d7d192a3598a25b76ae3647feac217c72a8",
+  "knobs": {
+    "blur_sigma": 0.0,
+    "contrast": 1.0,
+    "size_px": 6.0,
+    "tilt_deg": 0.0
+  },
+  "question": "What is the earliest departure time to XANTHEHOLLOW? Answer as HH:MM.",
+  "scene_id": "board-7002-000006",
+  "schema_version": "1.0",
+  "seed": 4106318169,
+  "skill": "earliest_to",
+  "task_id": "board-7002-000006-q2",
+  "uses": [
+    "r0/dest",
+    "r0/time",
+    "r1/dest",
+    "r1/time"
+  ],
+  "values": {
+    "r0/dest": "XANTHEHOLLOW",
+    "r0/plat": "7",
+    "r0/status": "CANCELLED",
+    "r0/time": "13:09",
+    "r1/dest": "XANTHEHOLLOW",
+    "r1/plat": "4",
+    "r1/status": "DELAYED",
+    "r1/time": "13:34",
+    "r2/dest": "ZEPHYRMOUTH",
+    "r2/plat": "12",
+    "r2/status": "CANCELLED",
+    "r2/time": "13:36",
+    "r3/dest": "LANTERNBY",
+    "r3/plat": "5",
+    "r3/status": "DELAYED",
+    "r3/time": "14:44",
+    "r4/dest": "VELLACOURT",
+    "r4/plat": "1",
+    "r4/status": "DELAYED",
+    "r4/time": "15:10",
+    "r5/dest": "MOSSVARRO",
+    "r5/plat": "11",
+    "r5/status": "CANCELLED",
+    "r5/time": "15:12"
+  }
+}

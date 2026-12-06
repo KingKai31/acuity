@@ -1,0 +1,58 @@
+{
+  "aliases": [],
+  "answer": "03:45",
+  "answer_type": "time",
+  "family": "board",
+  "family_version": "1.0",
+  "gates": {
+    "decoded_answer": "03:45",
+    "margin": 0.034255605482725326,
+    "passed": true
+  },
+  "image": "image.png",
+  "image_sha256": "4da3bb938ea28e5fa665e593ddb95107dd037f56607c79b68f299ea80e88407e",
+  "knobs": {
+    "blur_sigma": 3.0,
+    "contrast": 1.0,
+    "size_px": 32.0,
+    "tilt_deg": 0.0
+  },
+  "question": "What is the earliest departure time to KESTRELMERE? Answer as HH:MM.",
+  "scene_id": "board-7001-000003",
+  "schema_version": "1.0",
+  "seed": 2912118318,
+  "skill": "earliest_to",
+  "task_id": "board-7001-000003-q2",
+  "uses": [
+    "r0/dest",
+    "r0/time",
+    "r4/dest",
+    "r4/time"
+  ],
+  "values": {
+    "r0/dest": "KESTRELMERE",
+    "r0/plat": "2",
+    "r0/status": "ON TIME",
+    "r0/time": "03:45",
+    "r1/dest": "WILLOW CRAG",
+    "r1/plat": "12",
+    "r1/status": "DELAYED",
+    "r1/time": "03:59",
+    "r2/dest": "MISTY QUORN",
+    "r2/plat": "6",
+    "r2/status": "DELAYED",
+    "r2/time": "04:04",
+    "r3/dest": "WYRMSFORD",
+    "r3/plat": "11",
+    "r3/status": "DELAYED",
+    "r3/time": "04:28",
+    "r4/dest": "KESTRELMERE",
+    "r4/plat": "3",
+    "r4/status": "CANCELLED",
+    "r4/time": "05:16",
+    "r5/dest": "VELLACOURT",
+    "r5/plat": "12",
+    "r5/status": "ON TIME",
+    "r5/time": "06:13"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "aliases": [],
+  "answer": "16:13",
+  "answer_type": "time",
+  "family": "board",
+  "family_version": "1.0",
+  "gates": {
+    "decoded_answer": "16:13",
+    "margin": 0.039285545157422,
+    "passed": true
+  },
+  "image": "image.png",
+  "image_sha256": "51c8ded8bf7b75ee08b5dbaba7089162f88d6fd581a166edbc2f420bad69ce1d",
+  "knobs": {
+    "blur_sigma": 0.0,
+    "contrast": 1.0,
+    "size_px": 16.0,
+    "tilt_deg": 0.0
+  },
+  "question": "At what time does the service to FENNOWICK depart? Answer as HH:MM.",
+  "scene_id": "board-7002-000021",
+  "schema_version": "1.0",
+  "seed": 2622137928,
+  "skill": "lookup_time",
+  "task_id": "board-7002-000021-q0",
+  "uses": [
+    "r1/dest",
+    "r1/time"
+  ],
+  "values": {
+    "r0/dest": "THISTLEVANE",
+    "r0/plat": "12",
+    "r0/status": "ON TIME",
+    "r0/time": "15:49",
+    "r1/dest": "FENNOWICK",
+    "r1/plat": "12",
+    "r1/status": "ON TIME",
+    "r1/time": "16:13",
+    "r2/dest": "FROST BARROW",
+    "r2/plat": "4",
+    "r2/status": "DELAYED",
+    "r2/time": "16:19",
+    "r3/dest": "FROST BARROW",
+    "r3/plat": "1",
+    "r3/status": "DELAYED",
+    "r3/time": "16:45",
+    "r4/dest": "GLIMMERHOLT",
+    "r4/plat": "3",
+    "r4/status": "ON TIME",
+    "r4/time": "16:54",
+    "r5/dest": "BRINDLEMOOR",
+    "r5/plat": "4",
+    "r5/status": "CANCELLED",
+    "r5/time": "17:20"
+  }
+}

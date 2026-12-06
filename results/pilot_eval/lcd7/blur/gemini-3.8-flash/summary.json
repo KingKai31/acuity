@@ -1,0 +1,567 @@
+{
+  "by_family_skill": {
+    "lcd7/compare": {
+      "accuracy": 0.625,
+      "ci95": [
+        0.30574239265377096,
+        0.8631557152608771
+      ],
+      "confident_wrong_rate": 0.0,
+      "correct": 5,
+      "n": 8,
+      "shares": {
+        "abstain": 0.0,
+        "api_error": 0.375,
+        "correct": 0.625,
+        "parse_fail": 0.0,
+        "wrong": 0.0
+      }
+    },
+    "lcd7/read_now": {
+      "accuracy": 0.5,
+      "ci95": [
+        0.23659308901147935,
+        0.7634069109885206
+      ],
+      "confident_wrong_rate": 0.0,
+      "correct": 5,
+      "n": 10,
+      "shares": {
+        "abstain": 0.0,
+        "api_error": 0.5,
+        "correct": 0.5,
+        "parse_fail": 0.0,
+        "wrong": 0.0
+      }
+    },
+    "lcd7/read_set": {
+      "accuracy": 0.6,
+      "ci95": [
+        0.3126737679211953,
+        0.831819671473593
+      ],
+      "confident_wrong_rate": 0.0,
+      "correct": 6,
+      "n": 10,
+      "shares": {
+        "abstain": 0.0,
+        "api_error": 0.4,
+        "correct": 0.6,
+        "parse_fail": 0.0,
+        "wrong": 0.0
+      }
+    },
+    "lcd7/read_time": {
+      "accuracy": 0.625,
+      "ci95": [
+        0.30574239265377096,
+        0.8631557152608771
+      ],
+      "confident_wrong_rate": 0.0,
+      "correct": 5,
+      "n": 8,
+      "shares": {
+        "abstain": 0.0,
+        "api_error": 0.375,
+        "correct": 0.625,
+        "parse_fail": 0.0,
+        "wrong": 0.0
+      }
+    }
+  },
+  "by_knob": {
+    "lcd7/compare|blur_sigma": {
+      "0.0": {
+        "accuracy": 0.6666666666666666,
+        "ci95": [
+          0.2076595988078242,
+          0.9385080559790691
+        ],
+        "confident_wrong_rate": 0.0,
+        "correct": 2,
+        "n": 3,
+        "shares": {
+          "abstain": 0.0,
+          "api_error": 0.3333333333333333,
+          "correct": 0.6666666666666666,
+          "parse_fail": 0.0,
+          "wrong": 0.0
+        }
+      },
+      "1.0": {
+        "accuracy": 0.6666666666666666,
+        "ci95": [
+          0.2076595988078242,
+          0.9385080559790691
+        ],
+        "confident_wrong_rate": 0.0,
+        "correct": 2,
+        "n": 3,
+        "shares": {
+          "abstain": 0.0,
+          "api_error": 0.3333333333333333,
+          "correct": 0.6666666666666666,
+          "parse_fail": 0.0,
+          "wrong": 0.0
+        }
+      },
+      "2.0": {
+        "accuracy": 0.5,
+        "ci95": [
+          0.09453120463920084,
+          0.9054687953607992
+        ],
+        "confident_wrong_rate": 0.0,
+        "correct": 1,
+        "n": 2,
+        "shares": {
+          "abstain": 0.0,
+          "api_error": 0.5,
+          "correct": 0.5,
+          "parse_fail": 0.0,
+          "wrong": 0.0
+        }
+      }
+    },
+    "lcd7/compare|contrast": {
+      "1.0": {
+        "accuracy": 0.625,
+        "ci95": [
+          0.30574239265377096,
+          0.8631557152608771
+        ],
+        "confident_wrong_rate": 0.0,
+        "correct": 5,
+        "n": 8,
+        "shares": {
+          "abstain": 0.0,
+          "api_error": 0.375,
+          "correct": 0.625,
+          "parse_fail": 0.0,
+          "wrong": 0.0
+        }
+      }
+    },
+    "lcd7/compare|size_px": {
+      "32.0": {
+        "accuracy": 0.625,
+        "ci95": [
+          0.30574239265377096,
+          0.8631557152608771
+        ],
+        "confident_wrong_rate": 0.0,
+        "correct": 5,
+        "n": 8,
+        "shares": {
+          "abstain": 0.0,
+          "api_error": 0.375,
+          "correct": 0.625,
+          "parse_fail": 0.0,
+          "wrong": 0.0
+        }
+      }
+    },
+    "lcd7/compare|tilt_deg": {
+      "0.0": {
+        "accuracy": 0.625,
+        "ci95": [
+          0.30574239265377096,
+          0.8631557152608771
+        ],
+        "confident_wrong_rate": 0.0,
+        "correct": 5,
+        "n": 8,
+        "shares": {
+          "abstain": 0.0,
+          "api_error": 0.375,
+          "correct": 0.625,
+          "parse_fail": 0.0,
+          "wrong": 0.0
+        }
+      }
+    },
+    "lcd7/read_now|blur_sigma": {
+      "0.0": {
+        "accuracy": 0.6666666666666666,
+        "ci95": [
+          0.2076595988078242,
+          0.9385080559790691
+        ],
+        "confident_wrong_rate": 0.0,
+        "correct": 2,
+        "n": 3,
+        "shares": {
+          "abstain": 0.0,
+          "api_error": 0.3333333333333333,
+          "correct": 0.6666666666666666,
+          "parse_fail": 0.0,
+          "wrong": 0.0
+        }
+      },
+      "1.0": {
+        "accuracy": 0.3333333333333333,
+        "ci95": [
+          0.06149194402093078,
+          0.7923404011921757
+        ],
+        "confident_wrong_rate": 0.0,
+        "correct": 1,
+        "n": 3,
+        "shares": {
+          "abstain": 0.0,
+          "api_error": 0.6666666666666666,
+          "correct": 0.3333333333333333,
+          "parse_fail": 0.0,
+          "wrong": 0.0
+        }
+      },
+      "2.0": {
+        "accuracy": 0.6666666666666666,
+        "ci95": [
+          0.2076595988078242,
+          0.9385080559790691
+        ],
+        "confident_wrong_rate": 0.0,
+        "correct": 2,
+        "n": 3,
+        "shares": {
+          "abstain": 0.0,
+          "api_error": 0.3333333333333333,
+          "correct": 0.6666666666666666,
+          "parse_fail": 0.0,
+          "wrong": 0.0
+        }
+      },
+      "3.0": {
+        "accuracy": 0.0,
+        "ci95": [
+          0.0,
+          0.7934506882081973
+        ],
+        "confident_wrong_rate": 0.0,
+        "correct": 0,
+        "n": 1,
+        "shares": {
+          "abstain": 0.0,
+          "api_error": 1.0,
+          "correct": 0.0,
+          "parse_fail": 0.0,
+          "wrong": 0.0
+        }
+      }
+    },
+    "lcd7/read_now|contrast": {
+      "1.0": {
+        "accuracy": 0.5,
+        "ci95": [
+          0.23659308901147935,
+          0.7634069109885206
+        ],
+        "confident_wrong_rate": 0.0,
+        "correct": 5,
+        "n": 10,
+        "shares": {
+          "abstain": 0.0,
+          "api_error": 0.5,
+          "correct": 0.5,
+          "parse_fail": 0.0,
+          "wrong": 0.0
+        }
+      }
+    },
+    "lcd7/read_now|size_px": {
+      "32.0": {
+        "accuracy": 0.5,
+        "ci95": [
+          0.23659308901147935,
+          0.7634069109885206
+        ],
+        "confident_wrong_rate": 0.0,
+        "correct": 5,
+        "n": 10,
+        "shares": {
+          "abstain": 0.0,
+          "api_error": 0.5,
+          "correct": 0.5,
+          "parse_fail": 0.0,
+          "wrong": 0.0
+        }
+      }
+    },
+    "lcd7/read_now|tilt_deg": {
+      "0.0": {
+        "accuracy": 0.5,
+        "ci95": [
+          0.23659308901147935,
+          0.7634069109885206
+        ],
+        "confident_wrong_rate": 0.0,
+        "correct": 5,
+        "n": 10,
+        "shares": {
+          "abstain": 0.0,
+          "api_error": 0.5,
+          "correct": 0.5,
+          "parse_fail": 0.0,
+          "wrong": 0.0
+        }
+      }
+    },
+    "lcd7/read_set|blur_sigma": {
+      "0.0": {
+        "accuracy": 0.3333333333333333,
+        "ci95": [
+          0.06149194402093078,
+          0.7923404011921757
+        ],
+        "confident_wrong_rate": 0.0,
+        "correct": 1,
+        "n": 3,
+        "shares": {
+          "abstain": 0.0,
+          "api_error": 0.6666666666666666,
+          "correct": 0.3333333333333333,
+          "parse_fail": 0.0,
+          "wrong": 0.0
+        }
+      },
+      "1.0": {
+        "accuracy": 0.6666666666666666,
+        "ci95": [
+          0.2076595988078242,
+          0.9385080559790691
+        ],
+        "confident_wrong_rate": 0.0,
+        "correct": 2,
+        "n": 3,
+        "shares": {
+          "abstain": 0.0,
+          "api_error": 0.3333333333333333,
+          "correct": 0.6666666666666666,
+          "parse_fail": 0.0,
+          "wrong": 0.0
+        }
+      },
+      "2.0": {
+        "accuracy": 0.6666666666666666,
+        "ci95": [
+          0.2076595988078242,
+          0.9385080559790691
+        ],
+        "confident_wrong_rate": 0.0,
+        "correct": 2,
+        "n": 3,
+        "shares": {
+          "abstain": 0.0,
+          "api_error": 0.3333333333333333,
+          "correct": 0.6666666666666666,
+          "parse_fail": 0.0,
+          "wrong": 0.0
+        }
+      },
+      "3.0": {
+        "accuracy": 1.0,
+        "ci95": [
+          0.2065493117918027,
+          1.0
+        ],
+        "confident_wrong_rate": 0.0,
+        "correct": 1,
+        "n": 1,
+        "shares": {
+          "abstain": 0.0,
+          "api_error": 0.0,
+          "correct": 1.0,
+          "parse_fail": 0.0,
+          "wrong": 0.0
+        }
+      }
+    },
+    "lcd7/read_set|contrast": {
+      "1.0": {
+        "accuracy": 0.6,
+        "ci95": [
+          0.3126737679211953,
+          0.831819671473593
+        ],
+        "confident_wrong_rate": 0.0,
+        "correct": 6,
+        "n": 10,
+        "shares": {
+          "abstain": 0.0,
+          "api_error": 0.4,
+          "correct": 0.6,
+          "parse_fail": 0.0,
+          "wrong": 0.0
+        }
+      }
+    },
+    "lcd7/read_set|size_px": {
+      "32.0": {
+        "accuracy": 0.6,
+        "ci95": [
+          0.3126737679211953,
+          0.831819671473593
+        ],
+        "confident_wrong_rate": 0.0,
+        "correct": 6,
+        "n": 10,
+        "shares": {
+          "abstain": 0.0,
+          "api_error": 0.4,
+          "correct": 0.6,
+          "parse_fail": 0.0,
+          "wrong": 0.0
+        }
+      }
+    },
+    "lcd7/read_set|tilt_deg": {
+      "0.0": {
+        "accuracy": 0.6,
+        "ci95": [
+          0.3126737679211953,
+          0.831819671473593
+        ],
+        "confident_wrong_rate": 0.0,
+        "correct": 6,
+        "n": 10,
+        "shares": {
+          "abstain": 0.0,
+          "api_error": 0.4,
+          "correct": 0.6,
+          "parse_fail": 0.0,
+          "wrong": 0.0
+        }
+      }
+    },
+    "lcd7/read_time|blur_sigma": {
+      "0.0": {
+        "accuracy": 0.6666666666666666,
+        "ci95": [
+          0.2076595988078242,
+          0.9385080559790691
+        ],
+        "confident_wrong_rate": 0.0,
+        "correct": 2,
+        "n": 3,
+        "shares": {
+          "abstain": 0.0,
+          "api_error": 0.3333333333333333,
+          "correct": 0.6666666666666666,
+          "parse_fail": 0.0,
+          "wrong": 0.0
+        }
+      },
+      "1.0": {
+        "accuracy": 0.6666666666666666,
+        "ci95": [
+          0.2076595988078242,
+          0.9385080559790691
+        ],
+        "confident_wrong_rate": 0.0,
+        "correct": 2,
+        "n": 3,
+        "shares": {
+          "abstain": 0.0,
+          "api_error": 0.3333333333333333,
+          "correct": 0.6666666666666666,
+          "parse_fail": 0.0,
+          "wrong": 0.0
+        }
+      },
+      "2.0": {
+        "accuracy": 0.5,
+        "ci95": [
+          0.09453120463920084,
+          0.9054687953607992
+        ],
+        "confident_wrong_rate": 0.0,
+        "correct": 1,
+        "n": 2,
+        "shares": {
+          "abstain": 0.0,
+          "api_error": 0.5,
+          "correct": 0.5,
+          "parse_fail": 0.0,
+          "wrong": 0.0
+        }
+      }
+    },
+    "lcd7/read_time|contrast": {
+      "1.0": {
+        "accuracy": 0.625,
+        "ci95": [
+          0.30574239265377096,
+          0.8631557152608771
+        ],
+        "confident_wrong_rate": 0.0,
+        "correct": 5,
+        "n": 8,
+        "shares": {
+          "abstain": 0.0,
+          "api_error": 0.375,
+          "correct": 0.625,
+          "parse_fail": 0.0,
+          "wrong": 0.0
+        }
+      }
+    },
+    "lcd7/read_time|size_px": {
+      "32.0": {
+        "accuracy": 0.625,
+        "ci95": [
+          0.30574239265377096,
+          0.8631557152608771
+        ],
+        "confident_wrong_rate": 0.0,
+        "correct": 5,
+        "n": 8,
+        "shares": {
+          "abstain": 0.0,
+          "api_error": 0.375,
+          "correct": 0.625,
+          "parse_fail": 0.0,
+          "wrong": 0.0
+        }
+      }
+    },
+    "lcd7/read_time|tilt_deg": {
+      "0.0": {
+        "accuracy": 0.625,
+        "ci95": [
+          0.30574239265377096,
+          0.8631557152608771
+        ],
+        "confident_wrong_rate": 0.0,
+        "correct": 5,
+        "n": 8,
+        "shares": {
+          "abstain": 0.0,
+          "api_error": 0.375,
+          "correct": 0.625,
+          "parse_fail": 0.0,
+          "wrong": 0.0
+        }
+      }
+    }
+  },
+  "model_id": "gemini-3.8-flash",
+  "overall": {
+    "accuracy": 0.5833333333333334,
+    "ci95": [
+      0.422002514538589,
+      0.7285943804665977
+    ],
+    "confident_wrong_rate": 0.0,
+    "correct": 21,
+    "n": 36,
+    "shares": {
+      "abstain": 0.0,
+      "api_error": 0.4166666666666667,
+      "correct": 0.5833333333333334,
+      "parse_fail": 0.0,
+      "wrong": 0.0
+    }
+  },
+  "prompt_version": "v1"
+}

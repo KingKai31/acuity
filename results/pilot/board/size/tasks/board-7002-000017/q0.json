@@ -1,0 +1,56 @@
+{
+  "aliases": [],
+  "answer": "00:43",
+  "answer_type": "time",
+  "family": "board",
+  "family_version": "1.0",
+  "gates": {
+    "decoded_answer": "00:43",
+    "margin": 0.04071188852965901,
+    "passed": true
+  },
+  "image": "image.png",
+  "image_sha256": "16421fd31d4a8ded6bf047a4290f47bb3b50407586b3bc3b800b4b5f05c75a37",
+  "knobs": {
+    "blur_sigma": 0.0,
+    "contrast": 1.0,
+    "size_px": 64.0,
+    "tilt_deg": 0.0
+  },
+  "question": "At what time does the service to RAVENSQUILL depart? Answer as HH:MM.",
+  "scene_id": "board-7002-000017",
+  "schema_version": "1.0",
+  "seed": 3381574607,
+  "skill": "lookup_time",
+  "task_id": "board-7002-000017-q0",
+  "uses": [
+    "r1/dest",
+    "r1/time"
+  ],
+  "values": {
+    "r0/dest": "IVORSTEAD",
+    "r0/plat": "3",
+    "r0/status": "CANCELLED",
+    "r0/time": "00:35",
+    "r1/dest": "RAVENSQUILL",
+    "r1/plat": "10",
+    "r1/status": "DELAYED",
+    "r1/time": "00:43",
+    "r2/dest": "FROST BARROW",
+    "r2/plat": "10",
+    "r2/status": "CANCELLED",
+    "r2/time": "01:37",
+    "r3/dest": "EMBER REACH",
+    "r3/plat": "7",
+    "r3/status": "DELAYED",
+    "r3/time": "01:55",
+    "r4/dest": "IVORSTEAD",
+    "r4/plat": "7",
+    "r4/status": "ON TIME",
+    "r4/time": "02:15",
+    "r5/dest": "AMBERVOSK",
+    "r5/plat": "2",
+    "r5/status": "DELAYED",
+    "r5/time": "02:42"
+  }
+}

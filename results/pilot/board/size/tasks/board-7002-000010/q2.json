@@ -1,0 +1,58 @@
+{
+  "aliases": [],
+  "answer": "20:35",
+  "answer_type": "time",
+  "family": "board",
+  "family_version": "1.0",
+  "gates": {
+    "decoded_answer": "20:35",
+    "margin": 0.03864372611133249,
+    "passed": true
+  },
+  "image": "image.png",
+  "image_sha256": "71fba8b5eebfd2c27b3c538b7f6d8718068094c044c06b50233b842fc965e41d",
+  "knobs": {
+    "blur_sigma": 0.0,
+    "contrast": 1.0,
+    "size_px": 32.0,
+    "tilt_deg": 0.0
+  },
+  "question": "What is the earliest departure time to COPPER VALE? Answer as HH:MM.",
+  "scene_id": "board-7002-000010",
+  "schema_version": "1.0",
+  "seed": 247377306,
+  "skill": "earliest_to",
+  "task_id": "board-7002-000010-q2",
+  "uses": [
+    "r2/dest",
+    "r2/time",
+    "r4/dest",
+    "r4/time"
+  ],
+  "values": {
+    "r0/dest": "LANTERNBY",
+    "r0/plat": "3",
+    "r0/status": "ON TIME",
+    "r0/time": "18:59",
+    "r1/dest": "QUIET MARSH",
+    "r1/plat": "3",
+    "r1/status": "CANCELLED",
+    "r1/time": "20:26",
+    "r2/dest": "COPPER VALE",
+    "r2/plat": "10",
+    "r2/status": "ON TIME",
+    "r2/time": "20:35",
+    "r3/dest": "KESTRELMERE",
+    "r3/plat": "11",
+    "r3/status": "CANCELLED",
+    "r3/time": "20:44",
+    "r4/dest": "COPPER VALE",
+    "r4/plat": "1",
+    "r4/status": "CANCELLED",
+    "r4/time": "20:56",
+    "r5/dest": "ZEPHYRMOUTH",
+    "r5/plat": "5",
+    "r5/status": "CANCELLED",
+    "r5/time": "21:10"
+  }
+}

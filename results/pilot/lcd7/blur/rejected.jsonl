@@ -1,0 +1,43 @@
+{"failures": ["G3: margin 0.242 < 0.3865"], "knobs": {"blur_sigma": 3.0, "contrast": 1.0, "size_px": 32.0, "tilt_deg": 0.0}, "margin": 0.24151175735572028, "task_id": "lcd7-7001-000003-q1"}
+{"failures": ["G3: margin 0.294 < 0.3865"], "knobs": {"blur_sigma": 3.0, "contrast": 1.0, "size_px": 32.0, "tilt_deg": 0.0}, "margin": 0.29383196661626754, "task_id": "lcd7-7001-000003-q2"}
+{"failures": ["G3: margin 0.242 < 0.3865"], "knobs": {"blur_sigma": 3.0, "contrast": 1.0, "size_px": 32.0, "tilt_deg": 0.0}, "margin": 0.24151175735572028, "task_id": "lcd7-7001-000003-q3"}
+{"failures": ["G3: margin 0.263 < 0.3865"], "knobs": {"blur_sigma": 4.0, "contrast": 1.0, "size_px": 32.0, "tilt_deg": 0.0}, "margin": 0.26251989421870303, "task_id": "lcd7-7001-000004-q0"}
+{"failures": ["G3: margin 0.339 < 0.3865"], "knobs": {"blur_sigma": 4.0, "contrast": 1.0, "size_px": 32.0, "tilt_deg": 0.0}, "margin": 0.33853023429809886, "task_id": "lcd7-7001-000004-q1"}
+{"failures": ["G3: margin 0.249 < 0.3865"], "knobs": {"blur_sigma": 4.0, "contrast": 1.0, "size_px": 32.0, "tilt_deg": 0.0}, "margin": 0.24899344463739798, "task_id": "lcd7-7001-000004-q2"}
+{"failures": ["G3: margin 0.263 < 0.3865"], "knobs": {"blur_sigma": 4.0, "contrast": 1.0, "size_px": 32.0, "tilt_deg": 0.0}, "margin": 0.26251989421870303, "task_id": "lcd7-7001-000004-q3"}
+{"failures": ["G3: margin 0.048 < 0.3865"], "knobs": {"blur_sigma": 6.0, "contrast": 1.0, "size_px": 32.0, "tilt_deg": 0.0}, "margin": 0.04790834754798179, "task_id": "lcd7-7001-000005-q0"}
+{"failures": ["G2: decoded '16.6' != '15.6'", "G3: margin 0.086 < 0.3865"], "knobs": {"blur_sigma": 6.0, "contrast": 1.0, "size_px": 32.0, "tilt_deg": 0.0}, "margin": 0.08645502717644374, "task_id": "lcd7-7001-000005-q1"}
+{"failures": ["G2: decoded None != '03:39'", "G3: margin 0.000 < 0.3865"], "knobs": {"blur_sigma": 6.0, "contrast": 1.0, "size_px": 32.0, "tilt_deg": 0.0}, "margin": 0.0, "task_id": "lcd7-7001-000005-q2"}
+{"failures": ["G3: margin 0.048 < 0.3865"], "knobs": {"blur_sigma": 6.0, "contrast": 1.0, "size_px": 32.0, "tilt_deg": 0.0}, "margin": 0.04790834754798179, "task_id": "lcd7-7001-000005-q3"}
+{"failures": ["G3: margin 0.381 < 0.3865"], "knobs": {"blur_sigma": 3.0, "contrast": 1.0, "size_px": 32.0, "tilt_deg": 0.0}, "margin": 0.38063412774774696, "task_id": "lcd7-7001-000009-q0"}
+{"failures": ["G3: margin 0.247 < 0.3865"], "knobs": {"blur_sigma": 3.0, "contrast": 1.0, "size_px": 32.0, "tilt_deg": 0.0}, "margin": 0.24718022114102653, "task_id": "lcd7-7001-000009-q2"}
+{"failures": ["G3: margin 0.381 < 0.3865"], "knobs": {"blur_sigma": 3.0, "contrast": 1.0, "size_px": 32.0, "tilt_deg": 0.0}, "margin": 0.38063412774774696, "task_id": "lcd7-7001-000009-q3"}
+{"failures": ["G3: margin 0.297 < 0.3865"], "knobs": {"blur_sigma": 4.0, "contrast": 1.0, "size_px": 32.0, "tilt_deg": 0.0}, "margin": 0.29730572612426726, "task_id": "lcd7-7001-000010-q0"}
+{"failures": ["G3: margin 0.288 < 0.3865"], "knobs": {"blur_sigma": 4.0, "contrast": 1.0, "size_px": 32.0, "tilt_deg": 0.0}, "margin": 0.28808691564265815, "task_id": "lcd7-7001-000010-q1"}
+{"failures": ["G3: margin 0.055 < 0.3865"], "knobs": {"blur_sigma": 4.0, "contrast": 1.0, "size_px": 32.0, "tilt_deg": 0.0}, "margin": 0.05515009132978521, "task_id": "lcd7-7001-000010-q2"}
+{"failures": ["G3: margin 0.288 < 0.3865"], "knobs": {"blur_sigma": 4.0, "contrast": 1.0, "size_px": 32.0, "tilt_deg": 0.0}, "margin": 0.28808691564265815, "task_id": "lcd7-7001-000010-q3"}
+{"failures": ["G2: decoded None != '34.9'", "G3: margin 0.000 < 0.3865"], "knobs": {"blur_sigma": 6.0, "contrast": 1.0, "size_px": 32.0, "tilt_deg": 0.0}, "margin": 0.0, "task_id": "lcd7-7001-000011-q0"}
+{"failures": ["G2: decoded None != '35.0'", "G3: margin 0.000 < 0.3865"], "knobs": {"blur_sigma": 6.0, "contrast": 1.0, "size_px": 32.0, "tilt_deg": 0.0}, "margin": 0.0, "task_id": "lcd7-7001-000011-q1"}
+{"failures": ["G2: decoded None != '16:28'", "G3: margin 0.000 < 0.3865"], "knobs": {"blur_sigma": 6.0, "contrast": 1.0, "size_px": 32.0, "tilt_deg": 0.0}, "margin": 0.0, "task_id": "lcd7-7001-000011-q2"}
+{"failures": ["G2: decoded None != 'yes'", "G3: margin 0.000 < 0.3865"], "knobs": {"blur_sigma": 6.0, "contrast": 1.0, "size_px": 32.0, "tilt_deg": 0.0}, "margin": 0.0, "task_id": "lcd7-7001-000011-q3"}
+{"failures": ["G3: margin 0.369 < 0.3865"], "knobs": {"blur_sigma": 3.0, "contrast": 1.0, "size_px": 32.0, "tilt_deg": 0.0}, "margin": 0.36919340849841914, "task_id": "lcd7-7001-000015-q0"}
+{"failures": ["G3: margin 0.369 < 0.3865"], "knobs": {"blur_sigma": 3.0, "contrast": 1.0, "size_px": 32.0, "tilt_deg": 0.0}, "margin": 0.36919340849841914, "task_id": "lcd7-7001-000015-q3"}
+{"failures": ["G3: margin 0.300 < 0.3865"], "knobs": {"blur_sigma": 4.0, "contrast": 1.0, "size_px": 32.0, "tilt_deg": 0.0}, "margin": 0.30003885078089987, "task_id": "lcd7-7001-000016-q0"}
+{"failures": ["G3: margin 0.331 < 0.3865"], "knobs": {"blur_sigma": 4.0, "contrast": 1.0, "size_px": 32.0, "tilt_deg": 0.0}, "margin": 0.33121640073287995, "task_id": "lcd7-7001-000016-q1"}
+{"failures": ["G3: margin 0.103 < 0.3865"], "knobs": {"blur_sigma": 4.0, "contrast": 1.0, "size_px": 32.0, "tilt_deg": 0.0}, "margin": 0.10336413907025285, "task_id": "lcd7-7001-000016-q2"}
+{"failures": ["G3: margin 0.300 < 0.3865"], "knobs": {"blur_sigma": 4.0, "contrast": 1.0, "size_px": 32.0, "tilt_deg": 0.0}, "margin": 0.30003885078089987, "task_id": "lcd7-7001-000016-q3"}
+{"failures": ["G2: decoded None != '20.8'", "G3: margin 0.000 < 0.3865"], "knobs": {"blur_sigma": 6.0, "contrast": 1.0, "size_px": 32.0, "tilt_deg": 0.0}, "margin": 0.0, "task_id": "lcd7-7001-000017-q0"}
+{"failures": ["G2: decoded None != '33.5'", "G3: margin 0.000 < 0.3865"], "knobs": {"blur_sigma": 6.0, "contrast": 1.0, "size_px": 32.0, "tilt_deg": 0.0}, "margin": 0.0, "task_id": "lcd7-7001-000017-q1"}
+{"failures": ["G2: decoded '87:81' != '07:01'", "G3: margin 0.051 < 0.3865"], "knobs": {"blur_sigma": 6.0, "contrast": 1.0, "size_px": 32.0, "tilt_deg": 0.0}, "margin": 0.05100887425427354, "task_id": "lcd7-7001-000017-q2"}
+{"failures": ["G2: decoded None != 'yes'", "G3: margin 0.000 < 0.3865"], "knobs": {"blur_sigma": 6.0, "contrast": 1.0, "size_px": 32.0, "tilt_deg": 0.0}, "margin": 0.0, "task_id": "lcd7-7001-000017-q3"}
+{"failures": ["G3: margin 0.235 < 0.3865"], "knobs": {"blur_sigma": 3.0, "contrast": 1.0, "size_px": 32.0, "tilt_deg": 0.0}, "margin": 0.23522089038536564, "task_id": "lcd7-7001-000021-q1"}
+{"failures": ["G3: margin 0.269 < 0.3865"], "knobs": {"blur_sigma": 3.0, "contrast": 1.0, "size_px": 32.0, "tilt_deg": 0.0}, "margin": 0.2686561481629832, "task_id": "lcd7-7001-000021-q2"}
+{"failures": ["G3: margin 0.235 < 0.3865"], "knobs": {"blur_sigma": 3.0, "contrast": 1.0, "size_px": 32.0, "tilt_deg": 0.0}, "margin": 0.23522089038536564, "task_id": "lcd7-7001-000021-q3"}
+{"failures": ["G3: margin 0.309 < 0.3865"], "knobs": {"blur_sigma": 4.0, "contrast": 1.0, "size_px": 32.0, "tilt_deg": 0.0}, "margin": 0.30861086331771914, "task_id": "lcd7-7001-000022-q0"}
+{"failures": ["G3: margin 0.323 < 0.3865"], "knobs": {"blur_sigma": 4.0, "contrast": 1.0, "size_px": 32.0, "tilt_deg": 0.0}, "margin": 0.3230498793652785, "task_id": "lcd7-7001-000022-q1"}
+{"failures": ["G3: margin 0.271 < 0.3865"], "knobs": {"blur_sigma": 4.0, "contrast": 1.0, "size_px": 32.0, "tilt_deg": 0.0}, "margin": 0.2707840555095463, "task_id": "lcd7-7001-000022-q2"}
+{"failures": ["G3: margin 0.309 < 0.3865"], "knobs": {"blur_sigma": 4.0, "contrast": 1.0, "size_px": 32.0, "tilt_deg": 0.0}, "margin": 0.30861086331771914, "task_id": "lcd7-7001-000022-q3"}
+{"failures": ["G2: decoded None != '28.4'", "G3: margin 0.000 < 0.3865"], "knobs": {"blur_sigma": 6.0, "contrast": 1.0, "size_px": 32.0, "tilt_deg": 0.0}, "margin": 0.0, "task_id": "lcd7-7001-000023-q0"}
+{"failures": ["G2: decoded '18.7' != '15.7'", "G3: margin 0.028 < 0.3865"], "knobs": {"blur_sigma": 6.0, "contrast": 1.0, "size_px": 32.0, "tilt_deg": 0.0}, "margin": 0.027505575671040602, "task_id": "lcd7-7001-000023-q1"}
+{"failures": ["G2: decoded None != '04:21'", "G3: margin 0.000 < 0.3865"], "knobs": {"blur_sigma": 6.0, "contrast": 1.0, "size_px": 32.0, "tilt_deg": 0.0}, "margin": 0.0, "task_id": "lcd7-7001-000023-q2"}
+{"failures": ["G2: decoded None != 'no'", "G3: margin 0.000 < 0.3865"], "knobs": {"blur_sigma": 6.0, "contrast": 1.0, "size_px": 32.0, "tilt_deg": 0.0}, "margin": 0.0, "task_id": "lcd7-7001-000023-q3"}

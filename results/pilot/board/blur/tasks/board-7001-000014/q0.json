@@ -1,0 +1,56 @@
+{
+  "aliases": [],
+  "answer": "07:11",
+  "answer_type": "time",
+  "family": "board",
+  "family_version": "1.0",
+  "gates": {
+    "decoded_answer": "07:11",
+    "margin": 0.029248843674295144,
+    "passed": true
+  },
+  "image": "image.png",
+  "image_sha256": "9cd5b85962cce18c71151cf3310696f18c4036de61cc90f362d5ce39df6ae23c",
+  "knobs": {
+    "blur_sigma": 2.0,
+    "contrast": 1.0,
+    "size_px": 32.0,
+    "tilt_deg": 0.0
+  },
+  "question": "At what time does the service to SALTMARROW depart? Answer as HH:MM.",
+  "scene_id": "board-7001-000014",
+  "schema_version": "1.0",
+  "seed": 4169443577,
+  "skill": "lookup_time",
+  "task_id": "board-7001-000014-q0",
+  "uses": [
+    "r0/dest",
+    "r0/time"
+  ],
+  "values": {
+    "r0/dest": "SALTMARROW",
+    "r0/plat": "8",
+    "r0/status": "ON TIME",
+    "r0/time": "07:11",
+    "r1/dest": "DUSK HOLLOW",
+    "r1/plat": "5",
+    "r1/status": "CANCELLED",
+    "r1/time": "07:14",
+    "r2/dest": "WILLOW CRAG",
+    "r2/plat": "3",
+    "r2/status": "DELAYED",
+    "r2/time": "07:55",
+    "r3/dest": "SILVER NOOK",
+    "r3/plat": "6",
+    "r3/status": "ON TIME",
+    "r3/time": "08:07",
+    "r4/dest": "SILVER NOOK",
+    "r4/plat": "2",
+    "r4/status": "DELAYED",
+    "r4/time": "08:40",
+    "r5/dest": "GLIMMERHOLT",
+    "r5/plat": "5",
+    "r5/status": "ON TIME",
+    "r5/time": "09:01"
+  }
+}

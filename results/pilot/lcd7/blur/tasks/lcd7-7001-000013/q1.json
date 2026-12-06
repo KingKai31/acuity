@@ -1,0 +1,34 @@
+{
+  "aliases": [],
+  "answer": "22.1",
+  "answer_type": "number",
+  "family": "lcd7",
+  "family_version": "1.0",
+  "gates": {
+    "decoded_answer": "22.1",
+    "margin": 0.4884362247315375,
+    "passed": true
+  },
+  "image": "image.png",
+  "image_sha256": "b8fff29e8197a821b2bd7c0d3442300471044947cd847ac68ec1a764a44512f1",
+  "knobs": {
+    "blur_sigma": 1.0,
+    "contrast": 1.0,
+    "size_px": 32.0,
+    "tilt_deg": 0.0
+  },
+  "question": "What is the NOW temperature on the display, in °C? Answer with the number only.",
+  "scene_id": "lcd7-7001-000013",
+  "schema_version": "1.0",
+  "seed": 1331252149,
+  "skill": "read_now",
+  "task_id": "lcd7-7001-000013-q1",
+  "uses": [
+    "now"
+  ],
+  "values": {
+    "now": "22.1",
+    "set": "31.3",
+    "time": "23:57"
+  }
+}

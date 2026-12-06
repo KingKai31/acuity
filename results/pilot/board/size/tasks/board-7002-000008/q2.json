@@ -1,0 +1,58 @@
+{
+  "aliases": [],
+  "answer": "10:47",
+  "answer_type": "time",
+  "family": "board",
+  "family_version": "1.0",
+  "gates": {
+    "decoded_answer": "10:47",
+    "margin": 0.033646992135441534,
+    "passed": true
+  },
+  "image": "image.png",
+  "image_sha256": "30d587c95103e1d4d4fcfcb12092f8c097c95fee0934d1413e9f05025a2ebd94",
+  "knobs": {
+    "blur_sigma": 0.0,
+    "contrast": 1.0,
+    "size_px": 10.0,
+    "tilt_deg": 0.0
+  },
+  "question": "What is the earliest departure time to HARROWFEN? Answer as HH:MM.",
+  "scene_id": "board-7002-000008",
+  "schema_version": "1.0",
+  "seed": 444508801,
+  "skill": "earliest_to",
+  "task_id": "board-7002-000008-q2",
+  "uses": [
+    "r3/dest",
+    "r3/time",
+    "r5/dest",
+    "r5/time"
+  ],
+  "values": {
+    "r0/dest": "DRAVENPORT",
+    "r0/plat": "11",
+    "r0/status": "DELAYED",
+    "r0/time": "09:28",
+    "r1/dest": "QUARNHOLM",
+    "r1/plat": "2",
+    "r1/status": "DELAYED",
+    "r1/time": "10:18",
+    "r2/dest": "KESTRELMERE",
+    "r2/plat": "9",
+    "r2/status": "CANCELLED",
+    "r2/time": "10:23",
+    "r3/dest": "HARROWFEN",
+    "r3/plat": "7",
+    "r3/status": "DELAYED",
+    "r3/time": "10:47",
+    "r4/dest": "ORRINDALE",
+    "r4/plat": "1",
+    "r4/status": "CANCELLED",
+    "r4/time": "11:01",
+    "r5/dest": "HARROWFEN",
+    "r5/plat": "2",
+    "r5/status": "ON TIME",
+    "r5/time": "11:28"
+  }
+}

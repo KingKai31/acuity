@@ -1,0 +1,56 @@
+{
+  "aliases": [],
+  "answer": "19:17",
+  "answer_type": "time",
+  "family": "board",
+  "family_version": "1.0",
+  "gates": {
+    "decoded_answer": "19:17",
+    "margin": 0.040715497629767006,
+    "passed": true
+  },
+  "image": "image.png",
+  "image_sha256": "dd9981073d29f27193dfff99784b61654b478c32d0289072c9978f55337a6258",
+  "knobs": {
+    "blur_sigma": 0.0,
+    "contrast": 1.0,
+    "size_px": 64.0,
+    "tilt_deg": 0.0
+  },
+  "question": "At what time does the service to GLIMMERHOLT depart? Answer as HH:MM.",
+  "scene_id": "board-7002-000011",
+  "schema_version": "1.0",
+  "seed": 1526839537,
+  "skill": "lookup_time",
+  "task_id": "board-7002-000011-q0",
+  "uses": [
+    "r4/dest",
+    "r4/time"
+  ],
+  "values": {
+    "r0/dest": "ELDERQUILL",
+    "r0/plat": "10",
+    "r0/status": "CANCELLED",
+    "r0/time": "17:09",
+    "r1/dest": "COPPER VALE",
+    "r1/plat": "1",
+    "r1/status": "ON TIME",
+    "r1/time": "17:18",
+    "r2/dest": "LANTERNBY",
+    "r2/plat": "8",
+    "r2/status": "ON TIME",
+    "r2/time": "17:46",
+    "r3/dest": "FROST BARROW",
+    "r3/plat": "11",
+    "r3/status": "DELAYED",
+    "r3/time": "17:50",
+    "r4/dest": "GLIMMERHOLT",
+    "r4/plat": "10",
+    "r4/status": "CANCELLED",
+    "r4/time": "19:17",
+    "r5/dest": "FROST BARROW",
+    "r5/plat": "5",
+    "r5/status": "ON TIME",
+    "r5/time": "19:28"
+  }
+}

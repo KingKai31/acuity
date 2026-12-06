@@ -1,0 +1,58 @@
+{
+  "aliases": [],
+  "answer": "05:27",
+  "answer_type": "time",
+  "family": "board",
+  "family_version": "1.0",
+  "gates": {
+    "decoded_answer": "05:27",
+    "margin": 0.03863699389444741,
+    "passed": true
+  },
+  "image": "image.png",
+  "image_sha256": "dd3ae3948cf1a6b0609946e4ef0343fe842ed586773966f82ca03a0e18b58840",
+  "knobs": {
+    "blur_sigma": 0.0,
+    "contrast": 1.0,
+    "size_px": 32.0,
+    "tilt_deg": 0.0
+  },
+  "question": "What is the earliest departure time to QUIET MARSH? Answer as HH:MM.",
+  "scene_id": "board-7001-000006",
+  "schema_version": "1.0",
+  "seed": 3635185060,
+  "skill": "earliest_to",
+  "task_id": "board-7001-000006-q2",
+  "uses": [
+    "r0/dest",
+    "r0/time",
+    "r1/dest",
+    "r1/time"
+  ],
+  "values": {
+    "r0/dest": "QUIET MARSH",
+    "r0/plat": "6",
+    "r0/status": "DELAYED",
+    "r0/time": "05:27",
+    "r1/dest": "QUIET MARSH",
+    "r1/plat": "11",
+    "r1/status": "ON TIME",
+    "r1/time": "05:41",
+    "r2/dest": "BRINDLEMOOR",
+    "r2/plat": "10",
+    "r2/status": "CANCELLED",
+    "r2/time": "06:05",
+    "r3/dest": "WYRMSFORD",
+    "r3/plat": "10",
+    "r3/status": "DELAYED",
+    "r3/time": "06:34",
+    "r4/dest": "GILDED FEN",
+    "r4/plat": "12",
+    "r4/status": "CANCELLED",
+    "r4/time": "07:22",
+    "r5/dest": "MOSSVARRO",
+    "r5/plat": "7",
+    "r5/status": "CANCELLED",
+    "r5/time": "07:44"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "aliases": [],
+  "answer": "33.8",
+  "answer_type": "number",
+  "family": "lcd7",
+  "family_version": "1.0",
+  "gates": {
+    "decoded_answer": "33.8",
+    "margin": 0.39925936132738593,
+    "passed": true
+  },
+  "image": "image.png",
+  "image_sha256": "a073ff30ee2b83e97fb29d9fd449789ae94fb0a89a7918537f6c2605a61e0f46",
+  "knobs": {
+    "blur_sigma": 0.0,
+    "contrast": 1.0,
+    "size_px": 10.0,
+    "tilt_deg": 0.0
+  },
+  "question": "What is the SET temperature on the display, in °C? Answer with the number only.",
+  "scene_id": "lcd7-7002-000008",
+  "schema_version": "1.0",
+  "seed": 608184050,
+  "skill": "read_set",
+  "task_id": "lcd7-7002-000008-q0",
+  "uses": [
+    "set"
+  ],
+  "values": {
+    "now": "28.8",
+    "set": "33.8",
+    "time": "15:51"
+  }
+}

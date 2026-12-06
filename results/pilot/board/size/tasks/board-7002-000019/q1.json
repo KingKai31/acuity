@@ -1,0 +1,56 @@
+{
+  "aliases": [],
+  "answer": "4",
+  "answer_type": "number",
+  "family": "board",
+  "family_version": "1.0",
+  "gates": {
+    "decoded_answer": "4",
+    "margin": 0.07637701998633817,
+    "passed": true
+  },
+  "image": "image.png",
+  "image_sha256": "067f6be929852f36d14e70f15a7f6ab47d82849a908bb431fc467dd178d0f189",
+  "knobs": {
+    "blur_sigma": 0.0,
+    "contrast": 1.0,
+    "size_px": 8.0,
+    "tilt_deg": 0.0
+  },
+  "question": "From which platform does the service to LANTERNBY depart? Answer with the number only.",
+  "scene_id": "board-7002-000019",
+  "schema_version": "1.0",
+  "seed": 3409634104,
+  "skill": "lookup_platform",
+  "task_id": "board-7002-000019-q1",
+  "uses": [
+    "r5/dest",
+    "r5/plat"
+  ],
+  "values": {
+    "r0/dest": "GLIMMERHOLT",
+    "r0/plat": "5",
+    "r0/status": "ON TIME",
+    "r0/time": "13:43",
+    "r1/dest": "WYRMSFORD",
+    "r1/plat": "3",
+    "r1/status": "DELAYED",
+    "r1/time": "14:33",
+    "r2/dest": "WYRMSFORD",
+    "r2/plat": "8",
+    "r2/status": "DELAYED",
+    "r2/time": "15:06",
+    "r3/dest": "PELLIWICK",
+    "r3/plat": "8",
+    "r3/status": "DELAYED",
+    "r3/time": "15:08",
+    "r4/dest": "DUSK HOLLOW",
+    "r4/plat": "7",
+    "r4/status": "DELAYED",
+    "r4/time": "15:20",
+    "r5/dest": "LANTERNBY",
+    "r5/plat": "4",
+    "r5/status": "CANCELLED",
+    "r5/time": "15:21"
+  }
+}

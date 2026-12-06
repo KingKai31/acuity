@@ -1,0 +1,24 @@
+{
+  "acuity_version": "0.1.0",
+  "family": "board",
+  "grid": {
+    "size_px": [
+      6.0,
+      8.0,
+      10.0,
+      16.0,
+      32.0,
+      64.0
+    ]
+  },
+  "knobs": {
+    "blur_sigma": 0.0,
+    "contrast": 1.0,
+    "size_px": 32.0,
+    "tilt_deg": 0.0
+  },
+  "knobs_mode": "grid",
+  "n_scenes": 24,
+  "root_seed": 7002,
+  "schema_version": "1.0"
+}

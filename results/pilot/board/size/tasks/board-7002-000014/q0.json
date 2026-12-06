@@ -1,0 +1,56 @@
+{
+  "aliases": [],
+  "answer": "17:49",
+  "answer_type": "time",
+  "family": "board",
+  "family_version": "1.0",
+  "gates": {
+    "decoded_answer": "17:49",
+    "margin": 0.0994277545005573,
+    "passed": true
+  },
+  "image": "image.png",
+  "image_sha256": "8dd399fb55bf8f90f501c9df8fd0669167d3c4cf28b8bbacdef3a7ab17e4cb99",
+  "knobs": {
+    "blur_sigma": 0.0,
+    "contrast": 1.0,
+    "size_px": 10.0,
+    "tilt_deg": 0.0
+  },
+  "question": "At what time does the service to JUNIPERGATE depart? Answer as HH:MM.",
+  "scene_id": "board-7002-000014",
+  "schema_version": "1.0",
+  "seed": 3347341115,
+  "skill": "lookup_time",
+  "task_id": "board-7002-000014-q0",
+  "uses": [
+    "r1/dest",
+    "r1/time"
+  ],
+  "values": {
+    "r0/dest": "DRAVENPORT",
+    "r0/plat": "1",
+    "r0/status": "CANCELLED",
+    "r0/time": "17:41",
+    "r1/dest": "JUNIPERGATE",
+    "r1/plat": "8",
+    "r1/status": "DELAYED",
+    "r1/time": "17:49",
+    "r2/dest": "QUIET MARSH",
+    "r2/plat": "4",
+    "r2/status": "ON TIME",
+    "r2/time": "17:56",
+    "r3/dest": "QUIET MARSH",
+    "r3/plat": "7",
+    "r3/status": "CANCELLED",
+    "r3/time": "18:20",
+    "r4/dest": "MISTY QUORN",
+    "r4/plat": "2",
+    "r4/status": "CANCELLED",
+    "r4/time": "19:01",
+    "r5/dest": "THISTLEVANE",
+    "r5/plat": "9",
+    "r5/status": "DELAYED",
+    "r5/time": "20:06"
+  }
+}

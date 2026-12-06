@@ -1,0 +1,58 @@
+{
+  "aliases": [],
+  "answer": "18:06",
+  "answer_type": "time",
+  "family": "board",
+  "family_version": "1.0",
+  "gates": {
+    "decoded_answer": "18:06",
+    "margin": 0.03864372611133249,
+    "passed": true
+  },
+  "image": "image.png",
+  "image_sha256": "3d3020c756b4853e0b959d6078a8d72361427f0171195a1d6f4fbccfd940dc0b",
+  "knobs": {
+    "blur_sigma": 0.0,
+    "contrast": 1.0,
+    "size_px": 32.0,
+    "tilt_deg": 0.0
+  },
+  "question": "What is the earliest departure time to VELLACOURT? Answer as HH:MM.",
+  "scene_id": "board-7001-000000",
+  "schema_version": "1.0",
+  "seed": 4155568367,
+  "skill": "earliest_to",
+  "task_id": "board-7001-000000-q2",
+  "uses": [
+    "r0/dest",
+    "r0/time",
+    "r1/dest",
+    "r1/time"
+  ],
+  "values": {
+    "r0/dest": "VELLACOURT",
+    "r0/plat": "10",
+    "r0/status": "CANCELLED",
+    "r0/time": "18:06",
+    "r1/dest": "VELLACOURT",
+    "r1/plat": "10",
+    "r1/status": "DELAYED",
+    "r1/time": "18:16",
+    "r2/dest": "FROST BARROW",
+    "r2/plat": "6",
+    "r2/status": "DELAYED",
+    "r2/time": "18:21",
+    "r3/dest": "DUSK HOLLOW",
+    "r3/plat": "10",
+    "r3/status": "DELAYED",
+    "r3/time": "19:41",
+    "r4/dest": "IRON TARN",
+    "r4/plat": "12",
+    "r4/status": "CANCELLED",
+    "r4/time": "19:49",
+    "r5/dest": "THISTLEVANE",
+    "r5/plat": "5",
+    "r5/status": "CANCELLED",
+    "r5/time": "20:40"
+  }
+}

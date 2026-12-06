@@ -1,0 +1,56 @@
+{
+  "aliases": [],
+  "answer": "8",
+  "answer_type": "number",
+  "family": "board",
+  "family_version": "1.0",
+  "gates": {
+    "decoded_answer": "8",
+    "margin": 0.03864020713537031,
+    "passed": true
+  },
+  "image": "image.png",
+  "image_sha256": "1b5e3d5b6c59f90f391d370ee02c592ff54b451555e034546ef868027d265d4a",
+  "knobs": {
+    "blur_sigma": 0.0,
+    "contrast": 1.0,
+    "size_px": 32.0,
+    "tilt_deg": 0.0
+  },
+  "question": "From which platform does the service to ELDERQUILL depart? Answer with the number only.",
+  "scene_id": "board-7001-000012",
+  "schema_version": "1.0",
+  "seed": 202727443,
+  "skill": "lookup_platform",
+  "task_id": "board-7001-000012-q1",
+  "uses": [
+    "r0/dest",
+    "r0/plat"
+  ],
+  "values": {
+    "r0/dest": "ELDERQUILL",
+    "r0/plat": "8",
+    "r0/status": "ON TIME",
+    "r0/time": "06:24",
+    "r1/dest": "GLIMMERHOLT",
+    "r1/plat": "3",
+    "r1/status": "ON TIME",
+    "r1/time": "06:37",
+    "r2/dest": "LARK SPINDLE",
+    "r2/plat": "5",
+    "r2/status": "ON TIME",
+    "r2/time": "06:59",
+    "r3/dest": "LANTERNBY",
+    "r3/plat": "11",
+    "r3/status": "ON TIME",
+    "r3/time": "07:54",
+    "r4/dest": "LANTERNBY",
+    "r4/plat": "11",
+    "r4/status": "DELAYED",
+    "r4/time": "07:57",
+    "r5/dest": "WILLOW CRAG",
+    "r5/plat": "1",
+    "r5/status": "CANCELLED",
+    "r5/time": "08:10"
+  }
+}

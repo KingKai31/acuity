@@ -1,0 +1,34 @@
+{
+  "aliases": [],
+  "answer": "16:04",
+  "answer_type": "time",
+  "family": "lcd7",
+  "family_version": "1.0",
+  "gates": {
+    "decoded_answer": "16:04",
+    "margin": 0.4121207082245818,
+    "passed": true
+  },
+  "image": "image.png",
+  "image_sha256": "8750b4675c3a8dbfac9c4c3809a5a3c1a5a5a66e8f6981333a3b1d6abde0693a",
+  "knobs": {
+    "blur_sigma": 2.0,
+    "contrast": 1.0,
+    "size_px": 32.0,
+    "tilt_deg": 0.0
+  },
+  "question": "What time does the display show? Answer as HH:MM.",
+  "scene_id": "lcd7-7001-000002",
+  "schema_version": "1.0",
+  "seed": 1951603253,
+  "skill": "read_time",
+  "task_id": "lcd7-7001-000002-q2",
+  "uses": [
+    "time"
+  ],
+  "values": {
+    "now": "23.2",
+    "set": "11.3",
+    "time": "16:04"
+  }
+}

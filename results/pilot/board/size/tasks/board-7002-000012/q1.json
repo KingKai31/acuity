@@ -1,0 +1,56 @@
+{
+  "aliases": [],
+  "answer": "3",
+  "answer_type": "number",
+  "family": "board",
+  "family_version": "1.0",
+  "gates": {
+    "decoded_answer": "3",
+    "margin": 0.031664015218269004,
+    "passed": true
+  },
+  "image": "image.png",
+  "image_sha256": "3a87beb5278ff9195854ab8728909533fe8a8f8ccdb8522b5f6babc46e5ee5af",
+  "knobs": {
+    "blur_sigma": 0.0,
+    "contrast": 1.0,
+    "size_px": 6.0,
+    "tilt_deg": 0.0
+  },
+  "question": "From which platform does the service to NETTLECOMBE depart? Answer with the number only.",
+  "scene_id": "board-7002-000012",
+  "schema_version": "1.0",
+  "seed": 1282147016,
+  "skill": "lookup_platform",
+  "task_id": "board-7002-000012-q1",
+  "uses": [
+    "r0/dest",
+    "r0/plat"
+  ],
+  "values": {
+    "r0/dest": "NETTLECOMBE",
+    "r0/plat": "3",
+    "r0/status": "ON TIME",
+    "r0/time": "07:57",
+    "r1/dest": "CALDERWYN",
+    "r1/plat": "8",
+    "r1/status": "CANCELLED",
+    "r1/time": "08:32",
+    "r2/dest": "ELDERQUILL",
+    "r2/plat": "12",
+    "r2/status": "ON TIME",
+    "r2/time": "09:20",
+    "r3/dest": "SILVER NOOK",
+    "r3/plat": "9",
+    "r3/status": "DELAYED",
+    "r3/time": "09:36",
+    "r4/dest": "JUNIPERGATE",
+    "r4/plat": "6",
+    "r4/status": "DELAYED",
+    "r4/time": "10:11",
+    "r5/dest": "CALDERWYN",
+    "r5/plat": "4",
+    "r5/status": "CANCELLED",
+    "r5/time": "10:12"
+  }
+}

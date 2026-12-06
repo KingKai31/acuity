@@ -1,0 +1,58 @@
+{
+  "aliases": [],
+  "answer": "11:09",
+  "answer_type": "time",
+  "family": "board",
+  "family_version": "1.0",
+  "gates": {
+    "decoded_answer": "11:09",
+    "margin": 0.040715003112824055,
+    "passed": true
+  },
+  "image": "image.png",
+  "image_sha256": "4329bd370b819a14c1c5f10884ab96df6dead816ac79132c0bb56045dbfd000c",
+  "knobs": {
+    "blur_sigma": 0.0,
+    "contrast": 1.0,
+    "size_px": 64.0,
+    "tilt_deg": 0.0
+  },
+  "question": "What is the earliest departure time to FROST BARROW? Answer as HH:MM.",
+  "scene_id": "board-7002-000005",
+  "schema_version": "1.0",
+  "seed": 2038101755,
+  "skill": "earliest_to",
+  "task_id": "board-7002-000005-q2",
+  "uses": [
+    "r3/dest",
+    "r3/time",
+    "r5/dest",
+    "r5/time"
+  ],
+  "values": {
+    "r0/dest": "ELDERQUILL",
+    "r0/plat": "3",
+    "r0/status": "CANCELLED",
+    "r0/time": "09:30",
+    "r1/dest": "FENNOWICK",
+    "r1/plat": "3",
+    "r1/status": "DELAYED",
+    "r1/time": "10:51",
+    "r2/dest": "DRAVENPORT",
+    "r2/plat": "2",
+    "r2/status": "ON TIME",
+    "r2/time": "11:07",
+    "r3/dest": "FROST BARROW",
+    "r3/plat": "4",
+    "r3/status": "CANCELLED",
+    "r3/time": "11:09",
+    "r4/dest": "DUSK HOLLOW",
+    "r4/plat": "4",
+    "r4/status": "ON TIME",
+    "r4/time": "11:11",
+    "r5/dest": "FROST BARROW",
+    "r5/plat": "1",
+    "r5/status": "DELAYED",
+    "r5/time": "11:26"
+  }
+}
